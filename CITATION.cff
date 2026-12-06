@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this seismic dataset or widget in research, GIS, or journalism, please cite it using the metadata below."
+title: "Sismosfera Open Seismic Catalog & Real-Time 3D Observatory Widget"
+type: dataset
+authors:
+  - name: "Sismosfera Geophysical Observatory 3D"
+    website: "https://sismosfera.com"
+doi: "10.5281/zenodo.24890204"
+date-released: "2026-12-06"
+url: "https://sismosfera.com/datasets"
+repository-code: "https://github.com/Guillermo-Andreae/sismosfera-open-seismic-data"
+license: CC-BY-4.0
+keywords:
+  - seismology
+  - earthquakes
+  - sismos
+  - terremotos
+  - geojson
+  - latin-america
