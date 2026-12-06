@@ -1,0 +1,57 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sismosfera & TerremotosHoy — Public Real-Time Seismic Open Data API",
+    "version": "4.0.0",
+    "description": "API pública de solo lectura con sismicidad mundial e hispanoamericana verificada en tiempo real (USGS, EMSC y redes nacionales). Requiere atribución visible con enlace a https://sismosfera.com o https://terremotoshoy.com (CC BY 4.0).",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "contact": {
+      "name": "Observatorio Sismosfera",
+      "url": "https://sismosfera.com/datasets"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://sismosfera.com",
+      "description": "Servidor Principal HTTPS"
+    }
+  ],
+  "paths": {
+    "/datasets/sismos-recientes.geojson": {
+      "get": {
+        "operationId": "getRecentEarthquakesGeoJson",
+        "summary": "Obtiene los últimos 500 sismos verificados en formato estándar GeoJSON WGS84 con enlace canónico por evento.",
+        "responses": {
+          "200": {
+            "description": "Colección GeoJSON de eventos sísmicos verificados."
+          }
+        }
+      }
+    },
+    "/datasets/sismos-recientes.csv": {
+      "get": {
+        "operationId": "getRecentEarthquakesCsv",
+        "summary": "Obtiene tabla CSV de los últimos 500 sismos verificados (magnitud, profundidad, coordenadas y fuente oficial).",
+        "responses": {
+          "200": {
+            "description": "Tabla CSV UTF-8."
+          }
+        }
+      }
+    },
+    "/feed.xml": {
+      "get": {
+        "operationId": "getBreakingSeismicRss",
+        "summary": "Feed RSS actualizado al minuto con los últimos sismos relevantes.",
+        "responses": {
+          "200": {
+            "description": "Documento RSS 2.0 XML."
+          }
+        }
+      }
+    }
+  }
+}
