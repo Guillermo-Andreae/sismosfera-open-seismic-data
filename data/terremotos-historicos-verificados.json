@@ -1,0 +1,946 @@
+[
+  {
+    "id": "valdivia-1960",
+    "name": "Gran Terremoto de Valdivia de 1960",
+    "category": "megathrust",
+    "country": "Chile",
+    "location": "Lumaco / Valdivia, Región de Los Ríos",
+    "date_utc": "1960-05-22T19:11:14Z",
+    "year": 1960,
+    "lat": -39.5,
+    "lon": -74.5,
+    "depth_km": 33,
+    "mag": 9.5,
+    "mag_type": "Mw",
+    "energy_joules": "3.98e18",
+    "energy_tnt": "951 Megatones TNT",
+    "max_mmi": "XII",
+    "fault_system": "Megathrust Andino (Subducción Placa de Nazca bajo Sudamericana)",
+    "focal_mechanism": "Falla Inversa de Subducción (Ruptura de ~1.000 km)",
+    "casualties": {
+      "fatalities": "1.655 - 2.000 confirmados",
+      "injuries": "~3.000",
+      "displaced": "Más de 2.000.000 de personas sin hogar"
+    },
+    "damage_description": "Mayor terremoto instrumental registrado en la historia de la humanidad. Hundimiento tectónico costero de hasta 2.7 metros. Destrucción de Valdivia, Puerto Montt y Castro. El 'Riñihuazo': desborde inminente del lago Riñihue mitigado por una monumental obra de ingeniería de paleado en 60 días para salvar Valdivia. Colapso de puentes, vías férreas y redes de agua.",
+    "aftershocks": {
+      "description": "Secuencia precursora y réplicas masivas iniciadas el 21 de mayo en Concepción (M 8.1).",
+      "strongest": "M 7.8 (22 de mayo 21:03 UTC) y M 7.5 (23 de mayo)",
+      "sequence_duration": "Más de 14 meses de réplicas continuas M >= 5.5"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 25,
+      "runup_description": "Olas de 25 m arrasaron la costa chilena. Tsunami transpacífico: mató a 61 personas en Hilo (Hawái), 138 en Japón (Honshu) y 32 en Filipinas con alturas de 5 a 10 metros."
+    },
+    "scientific_legacy": "Comprobación observacional de las oscilaciones libres del planeta Tierra (modo fundamental 0S2 de ~54 minutos) predichas por la física teórica y confirmación de la teoría de la subducción.",
+    "sources": [
+      "USGS Centennial Catalog",
+      "NOAA NCEI Significant Earthquake Database",
+      "Centro Sismológico Nacional (CSN) Chile"
+    ]
+  },
+  {
+    "id": "alaska-1964",
+    "name": "Gran Terremoto de Alaska de 1964 (Viernes Santo)",
+    "category": "megathrust",
+    "country": "Estados Unidos",
+    "location": "Prince William Sound, Alaska",
+    "date_utc": "1964-03-28T03:36:16Z",
+    "year": 1964,
+    "lat": 61.02,
+    "lon": -147.65,
+    "depth_km": 25,
+    "mag": 9.2,
+    "mag_type": "Mw",
+    "energy_joules": "1.41e18",
+    "energy_tnt": "337 Megatones TNT",
+    "max_mmi": "XI",
+    "fault_system": "Megathrust Aleutiano (Subducción Placa del Pacífico bajo Norteamericana)",
+    "focal_mechanism": "Falla Inversa de Bajo Ángulo (Ruptura de ~800 km)",
+    "casualties": {
+      "fatalities": "131 fallecidos (115 por tsunami, 16 por colapso estructural)",
+      "injuries": "~1.000",
+      "displaced": "Cientos de familias desplazadas"
+    },
+    "damage_description": "Licuefacción masiva y deslizamientos devastadores en Anchorage (colapso de Turnagain Heights sobre arcillas Bootlegger Cove). Destrucción de puertos en Valdez, Seward y Kodiak. Levantamiento cosísmico de hasta 11.5 metros en Montague Island.",
+    "aftershocks": {
+      "description": "11 réplicas de M >= 6.0 durante las primeras 24 horas.",
+      "strongest": "M 6.7 a las pocas horas del evento principal",
+      "sequence_duration": "Miles de réplicas registradas durante más de 18 meses"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 67,
+      "runup_description": "Ola local de hasta 67 metros en Shoup Bay por deslizamiento submarino. Tsunami en costa oeste de EE.UU. mató a 15 personas en Crescent City, California."
+    },
+    "scientific_legacy": "Consolidación empírica definitiva de la Teoría de la Tectónica de Placas y creación del West Coast & Alaska Tsunami Warning Center (WCATWC).",
+    "sources": [
+      "USGS Professional Paper 541-546",
+      "NOAA NCEI"
+    ]
+  },
+  {
+    "id": "sumatra-2004",
+    "name": "Terremoto y Megatsunami del Océano Índico de 2004",
+    "category": "megathrust",
+    "country": "Indonesia",
+    "location": "Costa oeste del norte de Sumatra",
+    "date_utc": "2004-12-26T00:58:53Z",
+    "year": 2004,
+    "lat": 3.316,
+    "lon": 95.854,
+    "depth_km": 30,
+    "mag": 9.1,
+    "mag_type": "Mw",
+    "energy_joules": "1.00e18",
+    "energy_tnt": "239 Megatones TNT",
+    "max_mmi": "IX",
+    "fault_system": "Megathrust de Sunda (Subducción Placa Indo-Australiana bajo Placa de Birmania)",
+    "focal_mechanism": "Falla Inversa de Subducción (Zona de ruptura récord de ~1.300 km)",
+    "casualties": {
+      "fatalities": "227.898 víctimas confirmadas en 14 países (el más letal del siglo XXI)",
+      "injuries": "~125.000",
+      "displaced": "1.7 millones de personas sin hogar"
+    },
+    "damage_description": "Banda Aceh y la provincia de Aceh reducidas a escombros. Ciudades costeras de Indonesia, Tailandia (Phuket), Sri Lanka, India (Tamil Nadu) y Somalia arrasadas. Pérdidas económicas estimadas en 15.000 millones de USD.",
+    "aftershocks": {
+      "description": "Secuencia extraordinaria que disparó eventos sísmicos en todo el globo.",
+      "strongest": "Mw 8.7 (Terremoto de Nias-Simeulue, 28 de marzo de 2005)",
+      "sequence_duration": "Años de réplicas M >= 5.0 a lo largo del arco de Sunda"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 51,
+      "runup_description": "Megatsunami con olas de hasta 51 m en la costa de Aceh. Cruzó el Océano Índico a 800 km/h alcanzando África Oriental 7 horas después con olas de hasta 9 metros."
+    },
+    "scientific_legacy": "Desarrollo del Sistema de Alerta Temprana de Tsunami en el Océano Índico (IOTWMS) de la UNESCO y avance crucial en geodesia espacial de deformación cosísmica.",
+    "sources": [
+      "USGS ANSS",
+      "NOAA NCEI Global Historical Tsunami Database",
+      "UNESCO-IOC"
+    ]
+  },
+  {
+    "id": "tohoku-2011",
+    "name": "Gran Terremoto del Este de Japón de 2011 (Tohoku)",
+    "category": "megathrust",
+    "country": "Japón",
+    "location": "Honshu Oriental (Costa de Miyagi / Sendai)",
+    "date_utc": "2011-03-11T05:46:24Z",
+    "year": 2011,
+    "lat": 38.322,
+    "lon": 142.369,
+    "depth_km": 29,
+    "mag": 9.1,
+    "mag_type": "Mw",
+    "energy_joules": "1.00e18",
+    "energy_tnt": "239 Megatones TNT",
+    "max_mmi": "IX",
+    "fault_system": "Fosa de Japón (Subducción Placa del Pacífico bajo Placa de Ojotsk)",
+    "focal_mechanism": "Falla Inversa con Desplazamiento Cosísmico récord de 50 metros en fondo marino",
+    "casualties": {
+      "fatalities": "19.759 muertos y desaparecidos (certificados por la Agencia Nacional de Policía de Japón)",
+      "injuries": "6.242",
+      "displaced": "Más de 450.000 evacuados"
+    },
+    "damage_description": "Colapso de más de 120.000 edificios. Accidente Nuclear de Fukushima Daiichi (Nivel 7 INES) provocado por el anegamiento de generadores de emergencia por el tsunami. Daños económicos récord mundiales de ~360.000 millones de USD.",
+    "aftershocks": {
+      "description": "Secuencia extremadamente activa con más de 1.000 réplicas registradas.",
+      "strongest": "Mw 7.9 a 30 minutos del sismo principal",
+      "sequence_duration": "Sismicidad elevada durante más de una década"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 40.5,
+      "runup_description": "Ola máxima de 40.5 metros en Miyako (Iwate). El agua sobrepasó los muros costeros de protección de 10 metros en minutos, inundando 561 km² de tierra."
+    },
+    "scientific_legacy": "Revolución en la comprensión de la fricción dinámica en fallas submarinas someras (proyecto JFAST) y actualización mundial de normativas de seguridad nuclear.",
+    "sources": [
+      "Japan Meteorological Agency (JMA)",
+      "USGS ComCat",
+      "National Police Agency Japan"
+    ]
+  },
+  {
+    "id": "kamchatka-1952",
+    "name": "Gran Terremoto de Kamchatka de 1952",
+    "category": "megathrust",
+    "country": "Rusia",
+    "location": "Península de Kamchatka / Severo-Kurilsk",
+    "date_utc": "1952-11-04T16:58:28Z",
+    "year": 1952,
+    "lat": 52.75,
+    "lon": 160.06,
+    "depth_km": 30,
+    "mag": 9,
+    "mag_type": "Mw",
+    "energy_joules": "7.08e17",
+    "energy_tnt": "169 Megatones TNT",
+    "max_mmi": "X",
+    "fault_system": "Fosa de Kuriles-Kamchatka (Subducción Placa del Pacífico bajo Euroasiática)",
+    "focal_mechanism": "Falla Inversa de Subducción (Zona de ruptura de ~600 km)",
+    "casualties": {
+      "fatalities": "2.336 a 10.000 fallecidos (cifras oficiales desclasificadas)",
+      "injuries": "~1.500",
+      "displaced": "Población entera de Severo-Kurilsk evacuada"
+    },
+    "damage_description": "La ciudad soviética de Severo-Kurilsk en la isla Paramushir fue arrasada por tres olas sucesivas de tsunami. Colapso de factorías pesqueras e instalaciones navales militares.",
+    "aftershocks": {
+      "description": "Prolongada secuencia a lo largo del arco insular de las Kuriles.",
+      "strongest": "M 7.0 semanas después",
+      "sequence_duration": "Más de 8 meses de réplicas M >= 5.0"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 18,
+      "runup_description": "Olas de hasta 18 metros en las islas Kuriles. Llegó a Hawái con olas de 9 metros provocando daños por más de 1 millón de USD y llegó a las costas de Chile y Nueva Zelanda."
+    },
+    "scientific_legacy": "Impulsó la creación de la red de alerta de tsunamis de la URSS en el Pacífico Oriental.",
+    "sources": [
+      "USGS Centennial Catalog",
+      "Academia de Ciencias de Rusia",
+      "NOAA NCEI"
+    ]
+  },
+  {
+    "id": "maule-2010",
+    "name": "Terremoto del Maule de 2010 (27F)",
+    "category": "megathrust",
+    "country": "Chile",
+    "location": "Cobquecura, Regiones del Maule y Biobío",
+    "date_utc": "2010-02-27T06:34:08Z",
+    "year": 2010,
+    "lat": -36.122,
+    "lon": -72.898,
+    "depth_km": 22.9,
+    "mag": 8.8,
+    "mag_type": "Mw",
+    "energy_joules": "3.55e17",
+    "energy_tnt": "85 Megatones TNT",
+    "max_mmi": "IX",
+    "fault_system": "Megathrust Chileno (Subducción Placa de Nazca bajo Sudamericana)",
+    "focal_mechanism": "Falla Inversa de Subducción (Ruptura cosísmica de ~500 km)",
+    "casualties": {
+      "fatalities": "525 fallecidos certificados, 25 desaparecidos",
+      "injuries": "~12.000",
+      "displaced": "Más de 2.000.000 de damnificados"
+    },
+    "damage_description": "Colapso del edificio Alto Río en Concepción, colapso de pasos sobre nivel y autopistas. Destrucción de 370.000 viviendas y patrimonio histórico en adobe. Apagón eléctrico en el 93% del territorio chileno.",
+    "aftershocks": {
+      "description": "304 réplicas de magnitud >= 5.0 en los primeros 30 días.",
+      "strongest": "Mw 7.2 (Pichilemu, 11 de marzo de 2010)",
+      "sequence_duration": "Más de 2 años de actividad cortical y de contacto"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 29,
+      "runup_description": "Olas de hasta 29 m en Tirúa y Constitución. Afectó dramáticamente balnearios costeros como Dichato, Duao e Isla Juan Fernández."
+    },
+    "scientific_legacy": "Demostró el excelente desempeño de la norma chilena NCh433 para hormigón armado y reestructuró por completo el SHOA y la ONEMI (actual SENAPRED).",
+    "sources": [
+      "Centro Sismológico Nacional (CSN) Chile",
+      "USGS ComCat"
+    ]
+  },
+  {
+    "id": "lisboa-1755",
+    "name": "Gran Terremoto de Lisboa de 1755",
+    "category": "destructive",
+    "country": "Portugal",
+    "location": "Banco de Gorringe / Cabo San Vicente, Océano Atlántico",
+    "date_utc": "1755-11-01T09:40:00Z",
+    "year": 1755,
+    "lat": 36,
+    "lon": -10.5,
+    "depth_km": 30,
+    "mag": 8.7,
+    "mag_type": "Mw",
+    "energy_joules": "1.78e17",
+    "energy_tnt": "42 Megatones TNT",
+    "max_mmi": "XI",
+    "fault_system": "Límite de Placas Azores-Gibraltar (Convergencia África - Eurasia)",
+    "focal_mechanism": "Falla Inversa / Cabalgamiento Oceánico",
+    "casualties": {
+      "fatalities": "40.000 - 60.000 en Lisboa; ~10.000 adicionales en Marruecos y España",
+      "injuries": "~30.000",
+      "displaced": "La casi totalidad de la población de Lisboa quedó sin hogar"
+    },
+    "damage_description": "El 85% de los edificios de Lisboa colapsó. La combinación del sismo, un incendio incontrolable de 5 días alimentado por velas del Día de Todos los Santos y 3 olas de tsunami devastó el centro histórico y la biblioteca real.",
+    "aftershocks": {
+      "description": "Secuencia persistente con réplicas destructivas el mismo día y durante semanas.",
+      "strongest": "M ~7.0 a las 12:00 UTC del 1 de noviembre",
+      "sequence_duration": "Varios meses"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 20,
+      "runup_description": "Olas de 15 a 20 m inundaron el estuario del Tajo, Cádiz y Huelva. Cruzó el Atlántico provocando olas de 4 m en Martinica y Barbados."
+    },
+    "scientific_legacy": "Nacimiento de la Sismología Moderna: El Marqués de Pombal envió la primera encuesta sistemática de daños macrosísmicos a todas las parroquias del reino y lideró la reconstrucción con la estructura sismorresistente de madera 'Gaiola Pombalina'.",
+    "sources": [
+      "Instituto Português do Mar e da Atmosfera (IPMA)",
+      "NOAA NCEI"
+    ]
+  },
+  {
+    "id": "san-francisco-1906",
+    "name": "Terremoto de San Francisco de 1906",
+    "category": "destructive",
+    "country": "Estados Unidos",
+    "location": "Falla de San Andrés / Costa de San Francisco, California",
+    "date_utc": "1906-04-18T13:12:00Z",
+    "year": 1906,
+    "lat": 37.75,
+    "lon": -122.55,
+    "depth_km": 8,
+    "mag": 7.9,
+    "mag_type": "Mw",
+    "energy_joules": "1.12e16",
+    "energy_tnt": "2.7 Megatones TNT",
+    "max_mmi": "XI",
+    "fault_system": "Falla de San Andrés (Límite Transformante Placa del Pacífico - Norteamericana)",
+    "focal_mechanism": "Falla de Desgarre / Rumbo Dextral (Ruptura de 477 km, desplazamiento cosísmico de hasta 6 m)",
+    "casualties": {
+      "fatalities": "Más de 3.000 fallecidos documentados",
+      "injuries": "~10.000",
+      "displaced": "225.000 a 300.000 personas sin techo"
+    },
+    "damage_description": "Ruptura de cañerías de agua impidió combatir el colosal incendio que duró 4 días y destruyó más del 80% de San Francisco (más de 28.000 edificios reducidos a cenizas). Pérdidas superiores a 400 millones de USD de la época.",
+    "aftershocks": {
+      "description": "Réplicas violentas sentidas en toda California Central y Norte.",
+      "strongest": "M 6.7 a las 14:28 UTC del mismo día",
+      "sequence_duration": "Varios meses de réplicas activas"
+    },
+    "tsunami": {
+      "generated": false,
+      "max_height_meters": null,
+      "runup_description": "No aplicable (sismo predominantemente en tierra con mecanismo de rumbo horizontal)."
+    },
+    "scientific_legacy": "El informe de la Comisión Lawson y los estudios geodésicos de Henry Fielding Reid establecieron formalmente la 'Teoría del Rebote Elástico', principio fundamental de la sismotectónica moderna.",
+    "sources": [
+      "The California Earthquake of April 18, 1906 (Lawson Report)",
+      "USGS Earthquake Hazards Program"
+    ]
+  },
+  {
+    "id": "tangshan-1976",
+    "name": "Terremoto de Tangshan de 1976",
+    "category": "destructive",
+    "country": "China",
+    "location": "Tangshan, Provincia de Hebei",
+    "date_utc": "1976-07-27T19:42:54Z",
+    "year": 1976,
+    "lat": 39.63,
+    "lon": 118.18,
+    "depth_km": 12,
+    "mag": 7.5,
+    "mag_type": "Mw",
+    "energy_joules": "2.82e15",
+    "energy_tnt": "674 Kilotones TNT",
+    "max_mmi": "XI",
+    "fault_system": "Sistema de Falla Intraplaca de Tangshan (Corteza Continental de China del Norte)",
+    "focal_mechanism": "Falla de Rumbo / Desgarre con componente normal",
+    "casualties": {
+      "fatalities": "242.769 fallecidos confirmados oficialmente (estimaciones no oficiales hasta 655.000)",
+      "injuries": "Más de 164.000 heridos graves",
+      "displaced": "Toda la ciudad industrial desarticulada"
+    },
+    "damage_description": "Ocurrió a las 03:42 hora local con la población durmiendo. El 85% de las construcciones de mampostería no reforzada colapsó en 15 segundos. Colapso de minas de carbón, puentes de ferrocarril y redes de transporte.",
+    "aftershocks": {
+      "description": "Réplica devastadora 15 horas después causó miles de víctimas adicionales.",
+      "strongest": "Mw 7.1 en Luanxian (28 de julio 18:45 hora local)",
+      "sequence_duration": "Meses de réplicas en la cuenca de Bohai"
+    },
+    "tsunami": {
+      "generated": false,
+      "max_height_meters": null,
+      "runup_description": "No aplicable (sismo continental intraplaca somero)."
+    },
+    "scientific_legacy": "Hito dramático que llevó a la creación de códigos de construcción antisísmica obligatorios en China y al despliegue de redes nacionales de monitoreo cortical denso.",
+    "sources": [
+      "China Earthquake Administration (CEA)",
+      "USGS ComCat"
+    ]
+  },
+  {
+    "id": "kahramanmaras-2023",
+    "name": "Secuencia Sísmica de Turquía-Siria de 2023",
+    "category": "destructive",
+    "country": "Turquía / Siria",
+    "location": "Pazarcık & Elbistan, Kahramanmaraş / Gaziantep",
+    "date_utc": "2023-02-06T01:17:35Z",
+    "year": 2023,
+    "lat": 37.226,
+    "lon": 37.014,
+    "depth_km": 10,
+    "mag": 7.8,
+    "mag_type": "Mw",
+    "energy_joules": "7.94e15",
+    "energy_tnt": "1.9 Megatones TNT",
+    "max_mmi": "XII",
+    "fault_system": "Falla de Anatolia Oriental (East Anatolian Fault Zone, EAFZ)",
+    "focal_mechanism": "Falla de Rumbo Siniestral con ruptura combinada de más de 350 km y salto de 7.3 m",
+    "casualties": {
+      "fatalities": "59.259 fallecidos certificados (53.537 en Turquía, 5.951 en Siria)",
+      "injuries": "107.204",
+      "displaced": "Más de 1.500.000 de desplazados en tiendas y albergues"
+    },
+    "damage_description": "Secuencia de doblete sísmico (Mw 7.8 a la madrugada y Mw 7.5 nueve horas después en la Falla de Çardak). Colapso tipo 'sándwich' (pancake collapse) de más de 230.000 edificios. Antakya (Antioquía) destruida al 80%.",
+    "aftershocks": {
+      "description": "Más de 30.000 réplicas registradas en los primeros 3 meses.",
+      "strongest": "Mw 7.5 (doblete a 95 km al norte) y Mw 6.7",
+      "sequence_duration": "Secuencia hiperactiva prolongada"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 0.5,
+      "runup_description": "Tsunami menor registrado en el Mar Mediterráneo oriental (marégrafo de Erdemli registró oscilaciones de 50 cm)."
+    },
+    "scientific_legacy": "Caso de estudio fundamental de ruptura compuesta multifalla 'supershear' (velocidad de ruptura superior a la velocidad de las ondas S) y resonancia de sitio.",
+    "sources": [
+      "AFAD Turquía",
+      "Kandilli Observatory",
+      "USGS ComCat",
+      "EMSC"
+    ]
+  },
+  {
+    "id": "san-juan-1944",
+    "name": "Terremoto de San Juan de 1944 (Hito Fundacional INPRES)",
+    "category": "argentina",
+    "country": "Argentina",
+    "location": "La Laja, Albardón, Provincia de San Juan",
+    "date_utc": "1944-01-15T23:49:27Z",
+    "year": 1944,
+    "lat": -31.4,
+    "lon": -68.5,
+    "depth_km": 12,
+    "mag": 7.4,
+    "mag_type": "Ms",
+    "energy_joules": "1.41e15",
+    "energy_tnt": "337 Kilotones TNT",
+    "max_mmi": "IX",
+    "fault_system": "Falla La Laja (Sistema de Falla Inversa de la Precordillera Oriental Sanjuanina)",
+    "focal_mechanism": "Falla Inversa Somera de Basamento con escarpa cosísmica visible de 60 cm",
+    "casualties": {
+      "fatalities": "~10.000 víctimas fatales (10% de la población de la ciudad en 1944)",
+      "injuries": "Más de 12.000",
+      "displaced": "El 90% de la población de San Juan quedó a la intemperie"
+    },
+    "damage_description": "La mayor catástrofe natural de la historia argentina contemporánea. Destrucción de más del 80% de las construcciones de adobe no confinadas. Colapso de la Catedral, iglesias, hospitales y edificios públicos.",
+    "aftershocks": {
+      "description": "Intensa secuencia de réplicas sentidas diariamente durante meses.",
+      "strongest": "Réplica violenta a las pocas horas completó el colapso de muros remanentes",
+      "sequence_duration": "Más de 6 meses de actividad perceptible"
+    },
+    "tsunami": {
+      "generated": false,
+      "max_height_meters": null,
+      "runup_description": "No aplicable (sismo continental intraplaca andino somero)."
+    },
+    "scientific_legacy": "Marcó un antes y un después en la ingeniería estructural del país: dio origen al Consejo de Reconstrucción de San Juan (CONCAR), a las primeras normativas sismorresistentes argentinas y es el motivo directo por el cual la sede central del INPRES se ubica en San Juan.",
+    "sources": [
+      "INPRES (Catálogo de Terremotos Históricos de la República Argentina)",
+      "Castano (1977)",
+      "Groeber (1944)"
+    ]
+  },
+  {
+    "id": "caucete-1977",
+    "name": "Terremoto de Caucete de 1977",
+    "category": "argentina",
+    "country": "Argentina",
+    "location": "Sierra de Pie de Palo / Caucete, Provincia de San Juan",
+    "date_utc": "1977-11-23T09:26:23Z",
+    "year": 1977,
+    "lat": -31.5,
+    "lon": -67.75,
+    "depth_km": 17,
+    "mag": 7.4,
+    "mag_type": "Ms",
+    "energy_joules": "5.62e15",
+    "energy_tnt": "1.34 Megatones TNT",
+    "max_mmi": "IX",
+    "fault_system": "Sistema de Falla Niquizanga (Cabalgamiento del Macizo de Pie de Palo)",
+    "focal_mechanism": "Falla Inversa / Cabalgamiento de basamento cristalino",
+    "casualties": {
+      "fatalities": "65 a 125 personas fallecidas",
+      "injuries": "Más de 300",
+      "displaced": "Miles de familias en áreas rurales"
+    },
+    "damage_description": "Colapso de construcciones precarias de adobe en Caucete y 20 de Junio. Las edificaciones sismorresistentes de San Juan construidas tras 1944 resistieron con daños menores, demostrando la eficacia de la ingeniería antisísmica. Fenómeno masivo de licuefacción en el Valle de Tulum con eyección de lodo, conos de arena y fracturas que destruyeron viñedos y vías ferroviarias.",
+    "aftershocks": {
+      "description": "Extensa secuencia de más de 1.400 réplicas registradas por el INPRES.",
+      "strongest": "Ms 5.9 pocas horas después del evento principal",
+      "sequence_duration": "Varios meses de registro continuo"
+    },
+    "tsunami": {
+      "generated": false,
+      "max_height_meters": null,
+      "runup_description": "No aplicable (sismo continental intraplaca andino)."
+    },
+    "scientific_legacy": "Caso de estudio de referencia internacional en licuefacción de suelos aluviales y base empírica para la formulación de los reglamentos INPRES-CIRSOC 103 de construcciones sismorresistentes.",
+    "sources": [
+      "INPRES",
+      "USGS",
+      "Volponi et al. (1978)"
+    ]
+  },
+  {
+    "id": "mendoza-1861",
+    "name": "Gran Terremoto de Mendoza de 1861",
+    "category": "argentina",
+    "country": "Argentina",
+    "location": "Ciudad de Mendoza, Provincia de Mendoza",
+    "date_utc": "1861-03-20T23:30:00Z",
+    "year": 1861,
+    "lat": -32.89,
+    "lon": -68.84,
+    "depth_km": 10,
+    "mag": 7.2,
+    "mag_type": "Ms",
+    "energy_joules": "1.00e15",
+    "energy_tnt": "239 Kilotones TNT",
+    "max_mmi": "X",
+    "fault_system": "Fallas de la Precordillera Mendocina (Falla La Calera / Melocotón)",
+    "focal_mechanism": "Falla Inversa Somera Cortical",
+    "casualties": {
+      "fatalities": "4.247 a 6.000 fallecidos (un tercio de la población de la ciudad de 12.000 hab.)",
+      "injuries": "~2.500",
+      "displaced": "La ciudad colonial entera fue despoblada"
+    },
+    "damage_description": "Destrucción total del casco histórico de la Mendoza colonial fundada en 1561. El Cabildo, iglesias de adobe y miles de casas colapsaron en segundos. La rotura de acequias provocó inundaciones, sumadas a saqueos e incendios que ardieron durante días.",
+    "aftershocks": {
+      "description": "Secuencia persistente que duró más de dos meses.",
+      "strongest": "Réplicas fuertes durante la noche del 20 al 21 de marzo",
+      "sequence_duration": "Varios meses"
+    },
+    "tsunami": {
+      "generated": false,
+      "max_height_meters": null,
+      "runup_description": "No aplicable (sismo continental intraplaca)."
+    },
+    "scientific_legacy": "Forzó la refundación de Mendoza en la 'Ciudad Nueva' diseñada por el agrimensor Balloffet con un trazado urbano antisísmico pionero: calles anchas y cinco grandes plazas pensadas como zonas de seguridad.",
+    "sources": [
+      "INPRES",
+      "Museo del Área Fundacional de Mendoza",
+      "Verdaguer (1931)"
+    ]
+  },
+  {
+    "id": "salta-1948",
+    "name": "Terremoto de Salta de 1948",
+    "category": "argentina",
+    "country": "Argentina",
+    "location": "La Poma / Cordillera Oriental, Provincia de Salta",
+    "date_utc": "1948-08-25T06:09:23Z",
+    "year": 1948,
+    "lat": -24.9,
+    "lon": -65.5,
+    "depth_km": 50,
+    "mag": 7,
+    "mag_type": "Ms",
+    "energy_joules": "3.55e14",
+    "energy_tnt": "85 Kilotones TNT",
+    "max_mmi": "IX",
+    "fault_system": "Cabalgamiento de la Cordillera Oriental del NOA",
+    "focal_mechanism": "Falla Inversa con componente de profundidad intermedia",
+    "casualties": {
+      "fatalities": "Decenas de fallecidos y heridos en poblados de altura",
+      "injuries": "~150",
+      "displaced": "El pueblo de La Poma debió ser refundado en un nuevo emplazamiento"
+    },
+    "damage_description": "Destrucción casi completa de La Poma en los Valles Calchaquíes. Derrumbes y grietas severas en iglesias coloniales y fachadas de la ciudad de Salta y San Salvador de Jujuy.",
+    "aftershocks": {
+      "description": "Réplicas moderadas en el Valle de Lerma y la Quebrada del Toro.",
+      "strongest": "M 5.6 en días posteriores",
+      "sequence_duration": "Varias semanas"
+    },
+    "tsunami": {
+      "generated": false,
+      "max_height_meters": null,
+      "runup_description": "No aplicable (sismo continental del Noroeste Argentino)."
+    },
+    "scientific_legacy": "Evidenció la peligrosidad sísmica de las fallas activas de la Cordillera Oriental y Sierras Subandinas en el Noroeste Argentino.",
+    "sources": [
+      "INPRES",
+      "Universidad Nacional de Salta"
+    ]
+  },
+  {
+    "id": "tierra-del-fuego-1949",
+    "name": "Terremoto de Tierra del Fuego de 1949",
+    "category": "argentina",
+    "country": "Argentina",
+    "location": "Lago Fagnano, Tierra del Fuego",
+    "date_utc": "1949-12-17T09:53:30Z",
+    "year": 1949,
+    "lat": -54,
+    "lon": -69,
+    "depth_km": 15,
+    "mag": 7.8,
+    "mag_type": "Ms",
+    "energy_joules": "2.82e16",
+    "energy_tnt": "6.7 Megatones TNT",
+    "max_mmi": "VIII",
+    "fault_system": "Sistema de Falla Magallanes-Fagnano (Límite Placa Sudamericana - Placa de Scotia)",
+    "focal_mechanism": "Falla Transformante de Desgarre Siniestral con desplazamiento horizontal de hasta 6 metros",
+    "casualties": {
+      "fatalities": "Varias víctimas fatales en puestos rurales y aserraderos",
+      "injuries": "Decenas de lesionados",
+      "displaced": "Pobladores costeros del Lago Fagnano"
+    },
+    "damage_description": "Daños en Ushuaia, Río Grande y Punta Arenas. Deslizamientos de laderas y licuefacción masiva a lo largo de la costa del Lago Fagnano. Rotura de líneas telegráficas.",
+    "aftershocks": {
+      "description": "Secuencia con dos réplicas mayores destructivas.",
+      "strongest": "Ms 7.3 el mismo 17 de diciembre a las 15:07 UTC",
+      "sequence_duration": "Meses de réplicas en la cuenca de Scotia"
+    },
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 3,
+      "runup_description": "Tsunami lacustre interno (seiche) en el Lago Fagnano con olas de varios metros que anegaron muelles e instalaciones costeras."
+    },
+    "scientific_legacy": "El sismo de mayor magnitud registrado instrumentalmente en el extremo sur austral y la zona de contacto de la placa de Scotia de soberanía argentina.",
+    "sources": [
+      "INPRES",
+      "CADIC-CONICET Tierra del Fuego",
+      "USGS Centennial Catalog"
+    ]
+  },
+  {
+    "id": "mexico-1985",
+    "name": "Gran Terremoto de México de 1985",
+    "category": "subduction",
+    "country": "México",
+    "location": "Costas de Michoacán y Ciudad de México",
+    "date_utc": "1985-09-19T13:17:47Z",
+    "year": 1985,
+    "lat": 18.19,
+    "lon": -102.53,
+    "depth_km": 15,
+    "mag": 8.1,
+    "mag_type": "Mw",
+    "max_mmi": "IX",
+    "fault_system": "Fosa Mesoamericana (Subducción Placa de Cocos bajo Norteamericana)",
+    "focal_mechanism": "Falla Inversa de Bajo Ángulo",
+    "casualties": {
+      "fatalities": "~10.000 estimados",
+      "injuries": "~30.000",
+      "displaced": "Más de 100.000"
+    },
+    "damage_description": "Efecto de resonancia y amplificación por ondas superficiales en los sedimentos lacustres blandos del Valle de México. Colapso de más de 400 edificios en CDMX y transformación histórica de los códigos de construcción y protección civil.",
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 3
+    },
+    "sources": [
+      "Servicio Sismológico Nacional (SSN)",
+      "USGS"
+    ]
+  },
+  {
+    "id": "puebla-morelos-2017",
+    "name": "Terremoto de Puebla-Morelos de 2017 (19S)",
+    "category": "intraplate",
+    "country": "México",
+    "location": "Axochiapan, Morelos / Puebla / CDMX",
+    "date_utc": "2017-09-19T18:14:38Z",
+    "year": 2017,
+    "lat": 18.4,
+    "lon": -98.72,
+    "depth_km": 57,
+    "mag": 7.1,
+    "mag_type": "Mw",
+    "max_mmi": "VIII",
+    "fault_system": "Intraplaca en la Placa de Cocos subducida",
+    "focal_mechanism": "Falla Normal",
+    "casualties": {
+      "fatalities": "369",
+      "injuries": "~6.000",
+      "displaced": "Miles"
+    },
+    "damage_description": "Ocurrido en el aniversario del terremoto de 1985, apenas horas después del simulacro nacional. Fuerte sacudida intraplaca profunda con daños severos en Morelos, Puebla y Ciudad de México.",
+    "tsunami": {
+      "generated": false
+    },
+    "sources": [
+      "SSN México",
+      "USGS"
+    ]
+  },
+  {
+    "id": "peru-ancash-1970",
+    "name": "Terremoto y Aluvión de Ancash de 1970",
+    "category": "subduction_avalanche",
+    "country": "Perú",
+    "location": "Chimbote / Yungay, Región Ancash",
+    "date_utc": "1970-05-31T20:23:27Z",
+    "year": 1970,
+    "lat": -9.18,
+    "lon": -78.82,
+    "depth_km": 45,
+    "mag": 7.9,
+    "mag_type": "Mw",
+    "max_mmi": "IX",
+    "fault_system": "Fosa Perú-Chile (Subducción Placa de Nazca)",
+    "focal_mechanism": "Falla Inversa",
+    "casualties": {
+      "fatalities": "67.000 - 70.000",
+      "injuries": "143.000",
+      "displaced": "Más de 500.000"
+    },
+    "damage_description": "El sismo desprendió una cornisa gigantesca de hielo y roca del pico norte del Nevado Huascarán, originando un aluvión que sepultó la ciudad de Yungay en minutos. El mayor desastre natural de la historia de Perú.",
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 2
+    },
+    "sources": [
+      "Instituto Geofísico del Perú (IGP)",
+      "USGS"
+    ]
+  },
+  {
+    "id": "peru-pisco-2007",
+    "name": "Terremoto de Pisco e Ica de 2007",
+    "category": "subduction",
+    "country": "Perú",
+    "location": "Pisco, Ica, Chincha y Cañete",
+    "date_utc": "2007-08-15T23:40:57Z",
+    "year": 2007,
+    "lat": -13.35,
+    "lon": -76.51,
+    "depth_km": 39,
+    "mag": 8,
+    "mag_type": "Mw",
+    "max_mmi": "IX",
+    "fault_system": "Fosa Perú-Chile (Contacto Nazca-Sudamericana)",
+    "focal_mechanism": "Falla Inversa de Subducción",
+    "casualties": {
+      "fatalities": "595",
+      "injuries": "2.291",
+      "displaced": "Más de 400.000"
+    },
+    "damage_description": "Destrucción del 80% de Pisco y severos colapsos en Chincha, Ica y Cañete. Sentido intensamente en Lima.",
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 10
+    },
+    "sources": [
+      "IGP Perú",
+      "USGS"
+    ]
+  },
+  {
+    "id": "italia-laquila-2009",
+    "name": "Terremoto de L'Aquila de 2009",
+    "category": "apennine_normal",
+    "country": "Italia",
+    "location": "L'Aquila, Abruzzo",
+    "date_utc": "2009-04-06T01:32:39Z",
+    "year": 2009,
+    "lat": 42.33,
+    "lon": 13.33,
+    "depth_km": 8.8,
+    "mag": 6.3,
+    "mag_type": "Mw",
+    "max_mmi": "IX - X",
+    "fault_system": "Falla Normal de Paganica (Apeninos Centrales)",
+    "focal_mechanism": "Falla Normal Extensional",
+    "casualties": {
+      "fatalities": "309",
+      "injuries": "1.600",
+      "displaced": "Más de 65.000"
+    },
+    "damage_description": "Destrucción del centro histórico medieval de L'Aquila, colapso de edificios modernos y de la Casa dello Studente. Evento clave en la jurisprudencia y comunicación científica sísmica.",
+    "tsunami": {
+      "generated": false
+    },
+    "sources": [
+      "INGV Italia",
+      "EMSC"
+    ]
+  },
+  {
+    "id": "colombia-eje-cafetero-1999",
+    "name": "Terremoto del Eje Cafetero de 1999",
+    "category": "shallow_fault",
+    "country": "Colombia",
+    "location": "Armenia, Quindío / Pereira, Risaralda",
+    "date_utc": "1999-01-25T18:19:17Z",
+    "year": 1999,
+    "lat": 4.41,
+    "lon": -75.72,
+    "depth_km": 17,
+    "mag": 6.2,
+    "mag_type": "Mw",
+    "max_mmi": "IX",
+    "fault_system": "Sistema de Fallas de Romeral (Falla Armenia / Silvia-Pijao)",
+    "focal_mechanism": "Falla de Rumbo Transcurrente",
+    "casualties": {
+      "fatalities": "1.185",
+      "injuries": "8.500",
+      "displaced": "Más de 160.000"
+    },
+    "damage_description": "Devastación de la ciudad de Armenia con colapso de decenas de edificios y la estación central de bomberos. Reconstrucción financiada a través del FOREC.",
+    "tsunami": {
+      "generated": false
+    },
+    "sources": [
+      "Servicio Geológico Colombiano (SGC)",
+      "USGS"
+    ]
+  },
+  {
+    "id": "ecuador-pedernales-2016",
+    "name": "Terremoto de Pedernales de 2016",
+    "category": "subduction",
+    "country": "Ecuador",
+    "location": "Pedernales, Manabí / Esmeraldas",
+    "date_utc": "2016-04-16T23:58:37Z",
+    "year": 2016,
+    "lat": 0.37,
+    "lon": -79.94,
+    "depth_km": 20,
+    "mag": 7.8,
+    "mag_type": "Mw",
+    "max_mmi": "IX",
+    "fault_system": "Fosa Ecuador-Colombia (Subducción Placa de Nazca)",
+    "focal_mechanism": "Falla Inversa de Bajo Ángulo",
+    "casualties": {
+      "fatalities": "673",
+      "injuries": "6.274",
+      "displaced": "Más de 30.000"
+    },
+    "damage_description": "Severos colapsos en Pedernales, Portoviejo, Manta y Bahía de Caráquez. Deslizamientos masivos en carreteras costeras.",
+    "tsunami": {
+      "generated": true,
+      "max_height_meters": 1
+    },
+    "sources": [
+      "Instituto Geofísico EPN",
+      "USGS"
+    ]
+  },
+  {
+    "id": "taiwan-chichi-1999",
+    "name": "Gran Terremoto de Chi-Chi de 1999 (921)",
+    "category": "thrust",
+    "country": "Taiwan",
+    "location": "Condado de Nantou / Taichung",
+    "date_utc": "1999-09-20T17:47:18Z",
+    "year": 1999,
+    "lat": 23.77,
+    "lon": 120.98,
+    "depth_km": 8,
+    "mag": 7.7,
+    "mag_type": "Mw",
+    "max_mmi": "X",
+    "fault_system": "Falla Chelungpu",
+    "focal_mechanism": "Falla Inversa con Ruptura Superficial de ~100 km",
+    "casualties": {
+      "fatalities": "2.415",
+      "injuries": "11.305",
+      "displaced": "Más de 100.000"
+    },
+    "damage_description": "Ruptura superficial visible de hasta 8 metros de salto vertical. Colapso de puentes, escuelas y la represa de Shihgang.",
+    "tsunami": {
+      "generated": false
+    },
+    "sources": [
+      "Central Weather Administration (CWA)",
+      "USGS"
+    ]
+  },
+  {
+    "id": "islandia-olves-2008",
+    "name": "Terremoto de Ölfus de 2008",
+    "category": "strike_slip",
+    "country": "Iceland",
+    "location": "Hveragerði / Selfoss / Península de Reykjanes",
+    "date_utc": "2008-05-29T15:46:00Z",
+    "year": 2008,
+    "lat": 63.99,
+    "lon": -21.03,
+    "depth_km": 6,
+    "mag": 6.3,
+    "mag_type": "Mw",
+    "max_mmi": "VIII",
+    "fault_system": "Zona Sísmica del Sur de Islandia (SISZ) / Dorsal Mesoatlántica",
+    "focal_mechanism": "Doble Evento de Falla Transcurrente (Strike-Slip)",
+    "casualties": {
+      "fatalities": "0",
+      "injuries": "30",
+      "displaced": "Cientos temporalmente"
+    },
+    "damage_description": "Dos sismos consecutivos separados por segundos sacudieron Hveragerði y Selfoss. Grietas en el asfalto, caída de chimeneas y desprendimientos en montes cercanos.",
+    "tsunami": {
+      "generated": false
+    },
+    "sources": [
+      "Veðurstofa Íslands (IMO)",
+      "USGS"
+    ]
+  },
+  {
+    "id": "espana-lorca-2011",
+    "name": "Terremoto de Lorca de 2011",
+    "category": "shallow_fault",
+    "country": "España",
+    "location": "Lorca, Región de Murcia",
+    "date_utc": "2011-05-11T16:47:25Z",
+    "year": 2011,
+    "lat": 37.69,
+    "lon": -1.68,
+    "depth_km": 1,
+    "mag": 5.1,
+    "mag_type": "Mw",
+    "max_mmi": "VII - VIII",
+    "fault_system": "Falla de Alhama de Murcia (FAM)",
+    "focal_mechanism": "Falla de Desgarre Inverso",
+    "casualties": {
+      "fatalities": "9",
+      "injuries": "324",
+      "displaced": "Miles"
+    },
+    "damage_description": "A pesar de su magnitud moderada (5.1), su hipocentro extraordinariamente superficial (1 km) y la directividad de la ruptura causaron una aceleración de 0.37g y graves daños estructurales en el casco urbano de Lorca.",
+    "tsunami": {
+      "generated": false
+    },
+    "sources": [
+      "Instituto Geográfico Nacional (IGN)",
+      "USGS"
+    ]
+  },
+  {
+    "id": "nueva-zelanda-christchurch-2011",
+    "name": "Terremoto de Christchurch de 2011",
+    "category": "blind_thrust",
+    "country": "New Zealand",
+    "location": "Christchurch, Isla Sur",
+    "date_utc": "2011-02-21T23:51:42Z",
+    "year": 2011,
+    "lat": -43.58,
+    "lon": 172.68,
+    "depth_km": 5,
+    "mag": 6.2,
+    "mag_type": "Mw",
+    "max_mmi": "IX - X",
+    "fault_system": "Falla Ciega de Port Hills (Secuencia de Canterbury)",
+    "focal_mechanism": "Falla Inversa Oblicua",
+    "casualties": {
+      "fatalities": "185",
+      "injuries": "6.659",
+      "displaced": "Decenas de miles"
+    },
+    "damage_description": "Colapso de los edificios CTV y Pyne Gould, licuefacción masiva del suelo en suburbios enteros y destrucción del campanario de la Catedral de Christchurch. Aceleraciones extremas de suelo de hasta 2.2g.",
+    "tsunami": {
+      "generated": false
+    },
+    "sources": [
+      "GeoNet NZ",
+      "USGS"
+    ]
+  }
+]
