@@ -45,4 +45,4 @@ O mediante `<iframe>` directo desde [https://sismosfera.com/embebidos](https://s
 ## 📚 Cómo Citar (APA 7 / DataCite)
 > Sismosfera Observatorio Geofísico 3D. (2026). *Sismosfera Open Seismic Catalog: Real-Time & Historical Multi-Agency Verified Seismicity Dataset* [Dataset]. Zenodo (CERN). https://doi.org/10.5281/zenodo.24890204
 
-*Última sincronización automática verificada: `2026-12-07T13:21:35.955Z`.*
+*Última sincronización automática verificada: `2026-12-08T14:37:19.604Z`.*
