@@ -6,7 +6,7 @@ authors:
   - name: "Sismosfera Geophysical Observatory 3D"
     website: "https://sismosfera.com"
 doi: "10.5281/zenodo.24890204"
-date-released: "2026-12-08"
+date-released: "2026-12-09"
 url: "https://sismosfera.com/datasets"
 repository-code: "https://github.com/Guillermo-Andreae/sismosfera-open-seismic-data"
 license: CC-BY-4.0
