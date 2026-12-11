@@ -1,501 +1,501 @@
 event_id,datetime_utc,magnitude_mw,depth_km,latitude_wgs84,longitude_wgs84,epicenter_region,official_source,tsunami_flag,felt_reports,canonical_url
-aka2026ylcpez,2026-12-10T20:32:04.293Z,2,1.3,57.648,-153.717,"19 km NE of Larsen Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylcpez
-aka2026ylclqo,2026-12-10T20:27:57.158Z,3.1,72.7,59.813,-151.459,"8 km E of Nikolaevsk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylclqo
-20261210_0000272,2026-12-10T20:26:33.000Z,3,10,-8.01,120.41,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000272
-geonet_2026p929321,2026-12-10T20:22:24.692Z,2.3,12,-40.0704,175.0404,"15 km south of Whanganui, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p929321
-nc75476501,2026-12-10T20:11:41.340Z,0.3,2.2,38.8307,-122.818,"8 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476501
-aka2026ylbxek,2026-12-10T20:11:15.872Z,1.1,5,60.38,-152.614,"64 km NW of Ninilchik, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylbxek
-inpres_20261210200339,2026-12-10T20:03:39.000Z,2.9,114,-31.68,-67.03,"SAN JUAN, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210200339
-geonet_2026p929279,2026-12-10T20:00:16.184Z,3,5,-44.6106,167.6016,"25 km west of Milford Sound, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p929279
-20261210_0000261,2026-12-10T19:52:09.585Z,1.2,4.3,46.0322,7.3633,"SWITZERLAND",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000261
-inpres_20261210195024,2026-12-10T19:50:24.000Z,3.5,114,-31.49,-66.55,"LA RIOJA, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210195024
-20261210_0000260,2026-12-10T19:50:18.000Z,3.8,10,-1.57,138.89,"NEAR N COAST OF PAPUA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000260
-ci41588448,2026-12-10T19:48:17.070Z,0.6,1.8,33.4962,-116.4148,"21 km SSW of La Quinta, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588448
-20261210_0000265,2026-12-10T19:44:05.000Z,2,7,38.718,44.7542,"TURKEY-IRAN BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000265
-20261210_0000266,2026-12-10T19:41:21.000Z,1.3,7,37.9912,42.9297,"TURKEY-SYRIA-IRAQ BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000266
-20261210_0000259,2026-12-10T19:37:03.000Z,3.2,30,12.665,-88.354,"OFFSHORE EL SALVADOR",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000259
-aka2026ylaryx,2026-12-10T19:35:15.891Z,2.5,5,63.581,-150.691,"51 km E of Denali National Park, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylaryx
-20261210_0000258,2026-12-10T19:33:33.000Z,3.5,180,-1.33,101.45,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000258
-aka2026ylaqed,2026-12-10T19:33:20.814Z,2.7,57.8,61.071,-150.935,"10 km E of Tyonek, Alaska",USGS,0,1,https://sismosfera.com/sismo/aka2026ylaqed
-ci41588440,2026-12-10T19:31:03.130Z,0.7,2,35.7082,-117.5617,"14 km NE of Ridgecrest, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588440
-geonet_2026p929224,2026-12-10T19:30:41.209Z,2.3,21,-40.5289,175.463,"15 km north-east of Levin, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p929224
-20261210_0000256,2026-12-10T19:28:59.000Z,1.8,7,38.5565,39.5198,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000256
-20261210_0000257,2026-12-10T19:28:26.980Z,1.7,3.2,27.9811,-16.2603,"CANARY ISLANDS, SPAIN REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000257
-20261210_0000255,2026-12-10T19:28:02.708Z,1.7,4.5,46.9435,7.2062,"SWITZERLAND",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000255
-nc75476491,2026-12-10T19:26:24.910Z,0.7,2,38.83,-122.8157,"8 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476491
-nc75476486,2026-12-10T19:26:23.480Z,1.5,6.7,36.61,-121.2147,"11 km NW of Pinnacles, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476486
-aka2026ylajuc,2026-12-10T19:25:49.478Z,2.1,58,57.503,-155.1,"39 km W of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylajuc
-nc75476481,2026-12-10T19:23:17.190Z,1.8,6.4,39.2645,-123.2083,"0 km WSW of Redwood Valley, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476481
-aka2026ylaheo,2026-12-10T19:22:53.564Z,1.6,67.4,59.715,-152.193,"21 km WSW of Anchor Point, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylaheo
-20261210_0000254,2026-12-10T19:14:45.530Z,1.6,7,39.2127,28.1832,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000254
-nc75476476,2026-12-10T19:08:27.680Z,1,1.1,38.8033,-122.773,"3 km NNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476476
-20261210_0000251,2026-12-10T18:57:26.260Z,3.5,3.4,38.6557,44.7767,"TURKEY-IRAN BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000251
-geonet_2026p929154,2026-12-10T18:53:27.371Z,2.6,20.8,-37.9027,178.6996,"30 km east of Ruatoria, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p929154
-20261210_0000253,2026-12-10T18:51:48.000Z,1.4,7,38.5408,39.5013,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000253
-aka2026ykzepl,2026-12-10T18:49:53.542Z,0.6,5,60.732,-142.747,"78 km S of McCarthy, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykzepl
-ci41588424,2026-12-10T18:49:47.900Z,0.7,2.2,33.5132,-116.7353,"7 km SW of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588424
-geonet_2026p929142,2026-12-10T18:47:01.893Z,2.6,97.4,-39.5462,174.6929,"25 km north of Waverley, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p929142
-ci41588416,2026-12-10T18:46:47.400Z,0.9,4.9,35.675,-117.5645,"12 km ENE of Ridgecrest, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588416
-ingv_48312272,2026-12-10T18:46:37.900Z,1.1,6.5,42.8375,11.4997,"5 km SW Arcidosso (GR)",INGV,0,0,https://sismosfera.com/sismo/ingv_48312272
-aka2026ykzadp,2026-12-10T18:44:43.777Z,1,5,61.297,-147.466,"57 km S of Glacier View, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykzadp
-geonet_2026p929131,2026-12-10T18:41:25.310Z,1.2,19.2,-41.2709,175.2787,"15 km west of Martinborough, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p929131
-pr71541253,2026-12-10T18:36:37.570Z,3.1,20.9,19.1568,-67.1802,"74 km N of San Antonio, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541253
-20261210_0000252,2026-12-10T18:33:25.000Z,1.6,4.9,37.9395,36.2645,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000252
-aka2026ykypwz,2026-12-10T18:32:54.635Z,0.8,23.6,61.181,-152.153,"56 km WNW of Tyonek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykypwz
-aka2026ykylvj,2026-12-10T18:28:13.026Z,0.9,5,58.244,-155.154,"85 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykylvj
-20261210_0000245,2026-12-10T18:25:50.070Z,2.6,9.6,41.129,39.6908,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000245
-aka2026ykyjcg,2026-12-10T18:25:03.785Z,1.2,5,60.136,-153.871,"25 km ESE of Port Alsworth, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykyjcg
-20261210_0000246,2026-12-10T18:24:32.000Z,1.2,7,37.2115,43.763,"TURKEY-IRAQ BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000246
-20261210_0000247,2026-12-10T18:24:14.000Z,0.9,7.8,37.9687,29.0732,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000247
-ci41588408,2026-12-10T18:15:27.410Z,2,10.7,33.862,-118.498,"8 km WSW of Manhattan Beach, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588408
-ingv_48312162,2026-12-10T18:13:50.020Z,1,7.4,43.441,12.4915,"4 km E Pietralunga (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48312162
-hv75083117,2026-12-10T18:10:37.120Z,1.9,0.1,19.3007,-155.2133,"15 km S of Volcano, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083117
-20261210_0000239,2026-12-10T18:05:18.000Z,3.3,34,12.129,-87.475,"NEAR COAST OF NICARAGUA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000239
-ci41588400,2026-12-10T18:01:23.440Z,0.8,5.7,33.1838,-116.0413,"10 km ENE of Ocotillo Wells, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588400
-us6000uhj2,2026-12-10T18:01:12.412Z,4.7,10,33.8244,82.4206,"296 km S of Aqqan, China",USGS,0,0,https://sismosfera.com/sismo/us6000uhj2
-geonet_2026p929055,2026-12-10T18:00:56.956Z,1.9,5,-44.3155,168.9605,"40 km north of Wanaka, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p929055
-20261210_0000248,2026-12-10T18:00:15.000Z,1.5,7,37.7753,36.1188,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000248
-hv75083107,2026-12-10T17:58:31.060Z,2,30.8,19.1835,-155.4832,"2 km SSW of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083107
-20261210_0000244,2026-12-10T17:57:23.000Z,2.8,215.8,-21.81,-67.42,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000244
-aka2026ykxerq,2026-12-10T17:49:59.678Z,0.7,5,58.234,-155.091,"83 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykxerq
-20261210_0000238,2026-12-10T17:47:20.000Z,3.6,10,-7.98,120.35,"FLORES SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000238
-20261210_0000234,2026-12-10T17:45:39.500Z,3.6,80,0.18,-79.03,"NEAR COAST OF ECUADOR",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000234
-aka2026ykwywr,2026-12-10T17:43:17.639Z,0.6,5,61.362,-152.167,"63 km WNW of Beluga, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykwywr
-aka2026ykwtyl,2026-12-10T17:37:57.793Z,0.8,5.5,61.436,-152.292,"72 km WNW of Beluga, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykwtyl
-20261210_0000236,2026-12-10T17:32:39.000Z,2.5,135.9,-21.5,-68.47,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000236
-20261210_0000237,2026-12-10T17:31:14.000Z,3,205.4,-21.11,-67.65,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000237
-jma_6b1ae2ab71973906912546f4,2026-12-10T17:31:00.000Z,2.2,10,32.1,130.4,"Kagoshima, Japón (JMA)",JMA,0,0,https://sismosfera.com/sismo/jma_6b1ae2ab71973906912546f4
-ingv_48311992,2026-12-10T17:25:52.440Z,1.3,13,43.2772,12.7462,"2 km SW Fossato di Vico (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48311992
-nc75476446,2026-12-10T17:25:17.570Z,2.5,9.4,40.2833,-124.5673,"24 km W of Petrolia, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476446
-ci41588360,2026-12-10T17:23:37.570Z,0.9,2.1,36.0243,-117.7712,"16 km NE of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588360
-20261210_0000235,2026-12-10T17:19:58.700Z,1.6,7,40.852,31.797,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000235
-geonet_2026p928977,2026-12-10T17:19:14.292Z,2.5,20.7,-37.9485,178.7087,"35 km east of Ruatoria, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928977
-nc75476441,2026-12-10T17:18:11.610Z,1.1,2.3,38.836,-122.7855,"6 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476441
-20261210_0000233,2026-12-10T17:17:46.490Z,1.6,7,40.848,31.8067,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000233
-20261210_0000232,2026-12-10T17:17:45.000Z,2.7,85,-20.76,-69.16,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000232
-ingv_48311982,2026-12-10T17:11:48.130Z,0.4,8,38.0227,15.074,"4 km SW Tripi (ME)",INGV,0,0,https://sismosfera.com/sismo/ingv_48311982
-aka2026ykvvtk,2026-12-10T17:09:43.191Z,2.1,5,61.004,-147.64,"54 km WNW of Tatitlek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykvvtk
-aka2026ykvssv,2026-12-10T17:06:13.919Z,1,5,58.161,-154.909,"71 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykvssv
-ci41588352,2026-12-10T17:02:37.480Z,0.9,1.5,36.029,-117.7748,"16 km NE of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588352
-ingv_48311912,2026-12-10T17:00:57.980Z,1,6.6,43.3712,12.5233,"5 km W Gubbio (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48311912
-geonet_2026p928940,2026-12-10T16:59:37.021Z,2.5,43.3,-38.0808,177.5374,"20 km east of Opotiki, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928940
-hv75083092,2026-12-10T16:57:27.860Z,2.1,0.2,19.3053,-155.2232,"15 km S of Volcano, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083092
-us6000uhhs,2026-12-10T16:56:47.800Z,4.2,217,-24.0022,-66.6829,"44 km WNW of San Antonio de los Cobres, Argentina",USGS,0,0,https://sismosfera.com/sismo/us6000uhhs
-aka2026ykvcln,2026-12-10T16:47:29.562Z,3.2,68.2,62.509,-150.176,"7 km NNW of Chase, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykvcln
-ci41588336,2026-12-10T16:44:30.300Z,2.4,2.3,36.0277,-117.7725,"16 km NE of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588336
-20261210_0000231,2026-12-10T16:44:12.060Z,3,13.7,35.154,23.622,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000231
-20261210_0000227,2026-12-10T16:39:21.000Z,2.3,15,41.666,20.242,"ALBANIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000227
-uw714146322,2026-12-10T16:36:57.430Z,1.5,11.9,46.2585,-122.4267,"30 km S of Mossyrock, Washington",USGS,0,0,https://sismosfera.com/sismo/uw714146322
-ingv_48311802,2026-12-10T16:33:05.630Z,0.4,10.6,43.0242,13.082,"2 km SW Fiordimonte (MC)",INGV,0,0,https://sismosfera.com/sismo/ingv_48311802
-aka2026ykupcn,2026-12-10T16:32:04.711Z,1.8,25.4,60.809,-145.674,"29 km N of Cordova, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykupcn
-aka2026ykumrf,2026-12-10T16:29:14.465Z,0.7,18.9,60.034,-153.005,"67 km ENE of Pedro Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykumrf
-20261210_0000220,2026-12-10T16:24:32.000Z,3,115,-31.87,-67.11,"SAN JUAN, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000220
-us6000uhja,2026-12-10T16:23:33.543Z,1.7,5.2,44.0611,-70.5053,"6 km NNE of Casco, Maine",USGS,0,0,https://sismosfera.com/sismo/us6000uhja
-us6000uhhj,2026-12-10T16:22:13.584Z,5.1,10,-7.9559,130.2902,"Pulau Pulau Tanimbar, Indonesia",USGS,0,0,https://sismosfera.com/sismo/us6000uhhj
-20261210_0000222,2026-12-10T16:20:28.490Z,2.6,4,41.97,21.6,"REPUBLIC OF NORTH MACEDONIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000222
-aka2026yktysh,2026-12-10T16:13:06.573Z,2.2,5,53.708,-166.588,"18 km S of Unalaska, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yktysh
-geonet_2026p928846,2026-12-10T16:09:18.766Z,1.3,30,-38.3883,177.7097,"15 km east of Matawai, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928846
-20261210_0000228,2026-12-10T16:05:07.340Z,1.4,7,38.9567,26.7885,"NEAR THE COAST OF WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000228
-aka2026yktort,2026-12-10T16:01:35.240Z,1.6,17.3,60.847,-150.683,"8 km S of Point Possession, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yktort
-ci41588320,2026-12-10T16:00:23.380Z,1,8.5,35.3988,-117.8278,"18 km W of Johannesburg, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588320
-ci41588312,2026-12-10T15:56:27.820Z,0.7,2.6,36.0283,-117.7707,"16 km NE of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588312
-aka2026yktiih,2026-12-10T15:54:15.231Z,1.5,57.3,61.126,-150.226,"20 km WSW of Anchorage, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yktiih
-20261210_0000217,2026-12-10T15:47:14.000Z,2.5,118.5,-21.39,-68.86,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000217
-hv75083067,2026-12-10T15:40:05.320Z,2.3,0.1,19.3088,-155.2293,"14 km S of Volcano, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083067
-aka2026yksvwq,2026-12-10T15:39:51.080Z,0.8,46.6,58.212,-155.119,"81 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yksvwq
-20261210_0000214,2026-12-10T15:30:30.000Z,3.5,8,7.4667,-80.2112,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000214
-20261210_0000225,2026-12-10T15:29:18.140Z,1.6,9.4,37.828,36.1215,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000225
-geonet_2026p928766,2026-12-10T15:26:46.610Z,2.7,12.7,-41.8051,174.0218,"15 km south of Seddon, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928766
-20261210_0000219,2026-12-10T15:26:03.280Z,2.5,12,35.98,27.24,"DODECANESE ISLANDS, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000219
-20261210_0000218,2026-12-10T15:23:04.720Z,1.6,7,39.188,28.1717,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000218
-20261210_0000221,2026-12-10T15:17:26.330Z,1.6,10.8,38.4785,39.2847,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000221
-ci41588288,2026-12-10T15:12:32.530Z,1,2.5,36.027,-117.7727,"16 km NE of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588288
-20261210_0000212,2026-12-10T15:08:43.000Z,2.7,47.2,-29.77,-71.21,"COQUIMBO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000212
-ingv_48311372,2026-12-10T15:07:31.410Z,0.8,13.6,43.4213,12.7792,"7 km W Sassoferrato (AN)",INGV,0,0,https://sismosfera.com/sismo/ingv_48311372
-aka2026ykrtkv,2026-12-10T15:07:05.160Z,1.6,62.3,61.164,-150.769,"17 km E of Beluga, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykrtkv
-20261210_0000213,2026-12-10T15:03:23.000Z,3.7,4,7.5008,-80.2843,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000213
-20261210_0000211,2026-12-10T15:00:01.765Z,1.7,0.4,46.2356,6.9762,"SWITZERLAND",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000211
-geonet_2026p928706,2026-12-10T14:55:22.984Z,3.6,158.1,-37.8006,176.4436,"25 km south-east of Tauranga, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928706
-ci41588280,2026-12-10T14:54:28.990Z,1.2,8.6,32.6978,-115.8018,"18 km ESE of Ocotillo, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588280
-geonet_2026p928694,2026-12-10T14:48:13.731Z,1.9,5,-43.2183,171.9517,"20 km north-west of Oxford, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928694
-20261210_0000210,2026-12-10T14:45:30.000Z,3.3,300.1,-22.39,-66.4,"JUJUY, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000210
-20261210_0000209,2026-12-10T14:40:33.933Z,1.7,0.4,47.1637,7.2664,"SWITZERLAND",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000209
-nn00928072,2026-12-10T14:35:41.333Z,1.6,5,37.2999,-115.2981,"13 km WSW of Alamo, Nevada",USGS,0,0,https://sismosfera.com/sismo/nn00928072
-nc75476396,2026-12-10T14:33:56.860Z,1.3,2,38.8303,-122.8152,"8 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476396
-20261210_0000207,2026-12-10T14:32:12.570Z,1.5,11.2,39.1777,28.1665,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000207
-hv75083037,2026-12-10T14:29:02.660Z,2.5,0.9,19.3102,-155.2293,"14 km S of Volcano, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083037
-nc75476391,2026-12-10T14:27:09.180Z,1.2,1.3,38.8388,-122.7822,"5 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476391
-ingv_48311212,2026-12-10T14:25:57.480Z,0.8,7.4,43.1093,13.1648,"6 km SW Caldarola (MC)",INGV,0,0,https://sismosfera.com/sismo/ingv_48311212
-tx2026ygsomy,2026-12-10T14:19:26.974Z,1.5,6.7,31.663,-104.487,"57 km S of Whites City, New Mexico",USGS,0,0,https://sismosfera.com/sismo/tx2026ygsomy
-geonet_2026p928640,2026-12-10T14:19:25.780Z,2.7,24,-37.9273,178.6643,"30 km east of Ruatoria, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928640
-20261210_0000202,2026-12-10T14:12:38.000Z,2.6,16.1,-33.16,-72.31,"OFFSHORE VALPARAISO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000202
-20261210_0000203,2026-12-10T14:10:52.570Z,1.7,7.3,37.8773,36.6442,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000203
-20261210_0000204,2026-12-10T14:09:47.000Z,1.2,13.2,36.9378,27.4393,"DODECANESE IS.-TURKEY BORDER REG",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000204
-20261210_0000197,2026-12-10T14:09:27.000Z,3.4,37,-0.43,123.01,"SULAWESI, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000197
-20261210_0000201,2026-12-10T14:08:41.000Z,2.2,5.5,37.4457,38.8675,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000201
-aka2026ykptdn,2026-12-10T14:06:47.434Z,0.5,5,60.043,-153.064,"64 km ENE of Pedro Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykptdn
-20261210_0000206,2026-12-10T14:00:17.000Z,1.2,8.6,40.8638,31.7235,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000206
-20261210_0000196,2026-12-10T13:55:03.000Z,3.5,18,-4.91,-80.83,"PERU-ECUADOR BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000196
-20261210_0000194,2026-12-10T13:41:50.940Z,1.4,14.3,38.207,37.7047,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000194
-20261210_0000193,2026-12-10T13:39:14.000Z,2.5,146,11.764,-86.258,"NEAR COAST OF NICARAGUA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000193
-20261210_0000191,2026-12-10T13:26:54.000Z,3.5,55,23.546,93.436,"MYANMAR-INDIA BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000191
-20261210_0000192,2026-12-10T13:26:10.840Z,1.6,9.4,38.4953,37.3219,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000192
-20261210_0000190,2026-12-10T13:24:39.000Z,3,151.5,-21.03,-68.45,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000190
-us6000uhgr,2026-12-10T13:16:31.602Z,4.9,10,-3.3682,-77.5909,"110 km E of Gualaquiza, Ecuador",USGS,0,0,https://sismosfera.com/sismo/us6000uhgr
-nc75476376,2026-12-10T13:14:29.380Z,1,2.3,38.8228,-122.8425,"9 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476376
-nc75476371,2026-12-10T13:12:23.900Z,1.3,2,38.796,-122.7265,"3 km S of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476371
-20261210_0000208,2026-12-10T13:10:41.400Z,4.3,15,59.16,165.36,"NEAR E COAST OF KORYAKIA, RUSSIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000208
-aka2026yknvkg,2026-12-10T13:09:24.801Z,0.8,0.6,58.265,-155.157,"87 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yknvkg
-ci41588264,2026-12-10T13:08:21.610Z,1.8,10.9,32.8717,-116.2245,"26 km NW of Ocotillo, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588264
-aka2026yknujc,2026-12-10T13:08:12.280Z,0.8,5,58.25,-155.124,"85 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yknujc
-ci41588256,2026-12-10T13:07:27.980Z,1.2,10.6,32.8725,-116.2205,"26 km NW of Ocotillo, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588256
-hv75083007,2026-12-10T13:04:49.210Z,1.8,0.4,19.3063,-155.2302,"15 km S of Volcano, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083007
-20261210_0000187,2026-12-10T13:03:32.000Z,2.1,10,-26.421,27.6,"SOUTH AFRICA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000187
-20261210_0000186,2026-12-10T13:03:09.140Z,2.6,12,37.151,-4.0183,"SPAIN",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000186
-aka2026yknljy,2026-12-10T12:57:51.687Z,0.6,43.5,60.61,-152.764,"79 km W of Salamatof, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yknljy
-aka2026yknijg,2026-12-10T12:54:29.356Z,1.2,27,60.533,-152.969,"82 km ENE of Port Alsworth, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yknijg
-20261210_0000183,2026-12-10T12:44:02.000Z,3.8,10,-6.05,129.77,"BANDA SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000183
-20261210_0000182,2026-12-10T12:39:26.000Z,2.8,4.1,38.326,44.7828,"TURKEY-IRAN BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000182
-geonet_2026p928445,2026-12-10T12:36:00.938Z,2.5,12,-38.8728,179.4079,"110 km south-east of Tolaga Bay, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928445
-hv75082997,2026-12-10T12:33:01.300Z,2.1,30.3,19.16,-155.4973,"5 km SSW of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082997
-aka2026ykmmoi,2026-12-10T12:29:14.385Z,0.7,14.3,60.457,-153.145,"70 km ENE of Port Alsworth, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykmmoi
-20261210_0000179,2026-12-10T12:24:39.220Z,2.9,7,39.538,38.6382,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000179
-inpres_20261210122319,2026-12-10T12:23:19.000Z,2.7,6,-38.278,-68.995,"NEUQUEN, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210122319
-aka2026ykmcpd,2026-12-10T12:17:44.466Z,1.4,5,61.266,-147.706,"60 km S of Glacier View, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykmcpd
-ci41588248,2026-12-10T12:16:54.190Z,0.5,6.5,33.5393,-116.7042,"3 km WSW of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588248
-nc75476356,2026-12-10T12:12:11.050Z,1.5,2.6,38.822,-122.853,"10 km WNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476356
-nc75476351,2026-12-10T12:10:21.100Z,1.1,1.1,38.8137,-122.7838,"5 km NNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476351
-aka2026yklvmy,2026-12-10T12:09:26.933Z,2.8,18,53.233,-164.244,"142 km SE of Akutan, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yklvmy
-20261210_0000176,2026-12-10T12:06:23.000Z,4.4,2,7.4765,-80.5735,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000176
-nc75476346,2026-12-10T12:05:47.320Z,1,0.1,38.827,-122.8127,"7 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476346
-ci41588240,2026-12-10T12:05:05.650Z,0.5,5.9,33.5342,-116.7113,"4 km WSW of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588240
-nc75476331,2026-12-10T12:05:02.190Z,1.2,0.4,38.829,-122.8133,"8 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476331
-nc75476321,2026-12-10T12:04:42.000Z,0.7,0.8,38.8277,-122.8137,"7 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476321
-ci41588232,2026-12-10T12:03:44.710Z,0.9,12.2,32.8838,-116.2145,"26 km NW of Ocotillo, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588232
-20261210_0000181,2026-12-10T12:00:43.210Z,1.6,17.9,37.4095,-3.645,"SPAIN",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000181
-20261210_0000242,2026-12-10T11:58:26.000Z,2.1,11,33.5,125.92,"YELLOW SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000242
-20261210_0000174,2026-12-10T11:55:22.819Z,1.2,0.4,47.6833,8.3231,"GERMANY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000174
-20261210_0000173,2026-12-10T11:55:11.000Z,3.5,10,-5.34,104.58,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000173
-nc75476316,2026-12-10T11:53:52.970Z,0.7,1.9,38.8352,-122.8168,"8 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476316
-nc75476311,2026-12-10T11:51:19.610Z,1.4,6,38.7623,-122.4072,"14 km ESE of Hidden Valley Lake, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476311
-aka2026yklefl,2026-12-10T11:49:43.031Z,1.8,22,62.123,-148.162,"39 km NNE of Chickaloon, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yklefl
-20261210_0000171,2026-12-10T11:46:25.000Z,2.6,33,-20.81,-68.46,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000171
-aka2026ykkxos,2026-12-10T11:41:57.936Z,1.7,21.2,61.532,-146.651,"47 km NNW of Valdez, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykkxos
-20261210_0000185,2026-12-10T11:39:25.290Z,1.8,15.9,40.2093,31.7429,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000185
-aka2026ykkttc,2026-12-10T11:37:32.008Z,0.9,19.9,64.89,-149.033,"32 km N of Four Mile Road, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykkttc
-nc75476296,2026-12-10T11:37:03.460Z,0.7,5.6,38.8282,-122.8127,"7 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476296
-nc75476291,2026-12-10T11:33:35.770Z,0.7,1,38.8268,-122.8132,"7 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476291
-20261210_0000172,2026-12-10T11:33:14.430Z,1.9,7,38.131,38.5403,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000172
-20261210_0000184,2026-12-10T11:31:18.800Z,1.2,12,37.8574,27.0425,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000184
-20261210_0000189,2026-12-10T11:29:55.000Z,2.2,10,-25.932,29.143,"SOUTH AFRICA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000189
-pr71541248,2026-12-10T11:29:18.810Z,2.7,7.5,18.0897,-67.1613,"1 km WNW of Cabo Rojo, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541248
-ci41588224,2026-12-10T11:26:07.530Z,1.2,9.8,33.0593,-115.5737,"5 km ENE of Westmorland, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588224
-tx2026ygmsfr,2026-12-10T11:22:45.111Z,1.1,7.5,32.753,-100.679,"15 km NNE of Hermleigh, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026ygmsfr
-20261210_0000166,2026-12-10T11:22:41.516Z,2.2,5,45.0158,5.1306,"FRANCE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000166
-geonet_2026p928308,2026-12-10T11:22:38.041Z,2,5,-38.6015,176.2288,"15 km north-east of Taupo, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928308
-geonet_2026p928301,2026-12-10T11:19:01.789Z,1.7,5,-39.1563,175.6378,"20 km south-west of Turangi, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p928301
-aka2026ykkche,2026-12-10T11:17:23.995Z,1.4,5,58.185,-155.281,"84 km NW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykkche
-20261210_0000165,2026-12-10T11:15:16.000Z,3.6,25,-36.96,-73.54,"OFFSHORE BIO-BIO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000165
-ci41588216,2026-12-10T11:13:55.660Z,1.2,1.8,36.0295,-117.7775,"15 km E of Coso Junction, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588216
-aka2026ykjwxm,2026-12-10T11:11:12.201Z,2,19.1,61.112,-153.111,"106 km W of Tyonek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykjwxm
-ci41588208,2026-12-10T11:11:08.390Z,0.3,12.5,33.6483,-117.0112,"9 km SE of Winchester, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588208
-ci41588200,2026-12-10T11:10:46.750Z,1.2,2,36.0195,-117.771,"15 km NE of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588200
-20261210_0000158,2026-12-10T11:09:55.000Z,2.9,10,-5.33,104.6,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000158
-ci41588192,2026-12-10T11:06:43.860Z,1.4,2.1,36.0358,-117.7692,"16 km E of Coso Junction, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588192
-20261210_0000160,2026-12-10T11:06:22.040Z,2.8,7,37.7592,36.1042,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000160
-20261210_0000163,2026-12-10T11:05:16.000Z,3.4,11,-5.76,-78.73,"NORTHERN PERU",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000163
-us6000uhgd,2026-12-10T11:04:38.707Z,4.5,505,-18.8971,-178.0828,"289 km ESE of Levuka, Fiji",USGS,0,0,https://sismosfera.com/sismo/us6000uhgd
-ci41588184,2026-12-10T11:03:09.070Z,3.7,1.9,36.0297,-117.7743,"16 km E of Coso Junction, CA",USGS,0,6,https://sismosfera.com/sismo/ci41588184
-ssn_mx_20261210_050116_29,2026-12-10T11:01:16.000Z,2.9,37.3,17.041,-100.081,"4 km al Norte de Coyuca de Benitez, Guerrero, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_050116_29
-ssn_mx_20261210_050019_10,2026-12-10T11:00:19.000Z,1,12.7,22.99,-109.74,"9 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_050019_10
-ssn_mx_20261210_045927_12,2026-12-10T10:59:27.000Z,1.2,13.4,22.986,-109.739,"9 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_045927_12
-ci41588176,2026-12-10T10:58:27.530Z,0.8,1.8,36.0888,-117.6523,"27 km E of Coso Junction, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588176
-ssn_mx_20261210_045827_42,2026-12-10T10:58:27.000Z,4.2,3.4,15.604,-95.886,"32 km al Sureste de Crucecita, Oaxaca, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_045827_42
-20261210_0000155,2026-12-10T10:53:28.000Z,3.7,15,-8.55,116.04,"LOMBOK REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000155
-20261210_0000156,2026-12-10T10:48:24.000Z,4.5,22,8.6655,-82.8224,"PANAMA-COSTA RICA BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000156
-aka2026ykjckk,2026-12-10T10:47:33.370Z,1.7,23.9,61.744,-149.784,"12 km N of Houston, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykjckk
-20261210_0000151,2026-12-10T10:43:59.000Z,3.6,21,-2.36,140.24,"NEAR N COAST OF PAPUA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000151
-inpres_20261210104322,2026-12-10T10:43:22.000Z,3,101,-31.876,-69.14,"SAN JUAN, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210104322
-ingv_48310002,2026-12-10T10:42:16.220Z,0.8,6.6,43.4392,13.0008,"2 km SW Serra San Quirico (AN)",INGV,0,0,https://sismosfera.com/sismo/ingv_48310002
-20261210_0000150,2026-12-10T10:40:32.000Z,3.2,186,-21.22,-68.2,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000150
-inpres_20261210103444,2026-12-10T10:34:44.000Z,2.5,109,-31.677,-69.308,"SAN JUAN, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210103444
-ssn_mx_20261210_043310_13,2026-12-10T10:33:10.000Z,1.3,11.1,22.99,-109.745,"9 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_043310_13
-ssn_mx_20261210_043127_19,2026-12-10T10:31:27.000Z,1.9,13.6,22.98,-109.746,"10 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_043127_19
-20261210_0000153,2026-12-10T10:29:56.920Z,1.8,2,39.4013,39.091,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000153
-aka2026ykijbk,2026-12-10T10:26:37.012Z,1.9,80.2,60.925,-151.681,"33 km WSW of Tyonek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykijbk
-ssn_mx_20261210_042533_33,2026-12-10T10:25:33.000Z,3.3,5,18.937,-99.21,"3 km al Noreste de Cuernavaca, Morelos, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_042533_33
-hv75082962,2026-12-10T10:24:02.860Z,1.4,3.9,19.4517,-155.4443,"22 km W of Volcano, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082962
-aka2026ykihpf,2026-12-10T10:23:32.613Z,3.5,5,51.506,-179.984,"235 km WSW of Adak, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykihpf
-aka2026ykienv,2026-12-10T10:20:01.760Z,2.3,18.3,60.808,-149.302,"10 km SE of Sunrise, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykienv
-ssn_mx_20261210_041932_36,2026-12-10T10:19:32.000Z,3.6,8.5,16.272,-95.149,"10 km al Sureste de S Blas Atempa, Oaxaca, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_041932_36
-ssn_mx_20261210_041908_15,2026-12-10T10:19:08.000Z,1.5,12.1,22.988,-109.741,"9 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_041908_15
-20261210_0000145,2026-12-10T10:13:35.020Z,2.1,5,45.6526,4.2935,"FRANCE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000145
-hv75082957,2026-12-10T10:13:22.620Z,2.1,30.5,19.1957,-155.5148,"3 km WSW of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082957
-20261210_0000143,2026-12-10T10:11:05.000Z,2.8,94.2,-20.25,-69.31,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000143
-aka2026ykhwmd,2026-12-10T10:10:43.440Z,2.1,23,60.831,-149.664,"9 km S of Hope, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykhwmd
-ci41588168,2026-12-10T10:08:55.850Z,1,13.4,34.29,-118.5782,"4 km NNE of Chatsworth, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588168
-20261210_0000148,2026-12-10T10:08:41.170Z,1.4,25.7,38.7734,39.1437,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000148
-20261210_0000140,2026-12-10T10:04:16.000Z,2.5,132.1,-21.29,-68.45,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000140
-nc75476266,2026-12-10T10:03:40.490Z,0.8,2,38.8308,-122.8142,"8 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476266
-aka2026ykhmqn,2026-12-10T09:59:41.375Z,2.7,18.8,60.862,-147.606,"50 km W of Tatitlek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykhmqn
-aka2026ykhjtw,2026-12-10T09:56:04.592Z,1.8,19.7,60.548,-147.265,"47 km SW of Tatitlek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykhjtw
-ssn_mx_20261210_035500_12,2026-12-10T09:55:00.000Z,1.2,11.7,22.997,-109.747,"8 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_035500_12
-20261210_0000137,2026-12-10T09:54:08.131Z,2.1,0,45.4323,4.1652,"FRANCE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000137
-ssn_mx_20261210_035159_41,2026-12-10T09:51:59.000Z,4.1,10,23.739,-108.704,"127 km al Noreste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_035159_41
-20261210_0000167,2026-12-10T09:51:31.000Z,2.7,0,-32.917,-68.25,"MENDOZA, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000167
-nn00928063,2026-12-10T09:51:03.511Z,2.1,6.4,40.5099,-119.6438,"26 km WSW of Empire, Nevada",USGS,0,0,https://sismosfera.com/sismo/nn00928063
-aka2026ykhfiu,2026-12-10T09:50:59.067Z,1.1,15.9,61.12,-147.486,"52 km WNW of Tatitlek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykhfiu
-inpres_20261210095041,2026-12-10T09:50:41.000Z,2.7,8,-32.949,-68.3,"MENDOZA, Argentina (INPRES)",INPRES,0,5,https://sismosfera.com/sismo/inpres_20261210095041
-20261210_0000146,2026-12-10T09:46:49.000Z,0.8,6.8,39.56,27.6468,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000146
-20261210_0000135,2026-12-10T09:41:57.000Z,2.6,75.6,-22.85,-69.53,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000135
-ingv_48309652,2026-12-10T09:39:27.920Z,1.8,65.4,43.3668,12.2332,"8 km W Montone (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48309652
-20261210_0000164,2026-12-10T09:37:32.000Z,2.4,2,40.16,19.94,"ALBANIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000164
-20261210_0000133,2026-12-10T09:36:00.000Z,1.6,7.1,41.4208,27.515,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000133
-hv75082932,2026-12-10T09:28:02.120Z,2.3,30.7,19.1742,-155.5132,"4 km SW of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082932
-nc75476251,2026-12-10T09:27:19.600Z,1.5,6.2,39.4947,-123.3657,"6 km NNE of Brooktrails, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476251
-ssn_mx_20261210_032145_13,2026-12-10T09:21:45.000Z,1.3,11.7,22.998,-109.739,"8 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_032145_13
-20261210_0000129,2026-12-10T09:19:47.000Z,3,14,10.903,-86.447,"OFF COAST OF COSTA RICA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000129
-20261210_0000126,2026-12-10T09:17:46.900Z,2.8,1,50.2189,18.9898,"POLAND",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000126
-20261210_0000136,2026-12-10T09:16:20.000Z,1.9,30.9,35.7772,29.7433,"EASTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000136
-ingv_48309412,2026-12-10T09:12:21.470Z,0.5,4.2,43.3845,12.5192,"6 km NW Gubbio (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48309412
-hv75082917,2026-12-10T09:08:11.570Z,2,29.1,19.1592,-155.518,"6 km SW of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082917
-ssn_mx_20261210_030638_12,2026-12-10T09:06:38.000Z,1.2,12.4,23.032,-109.745,"5 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_030638_12
-ssn_mx_20261210_030141_16,2026-12-10T09:01:41.000Z,1.6,11.7,22.995,-109.748,"8 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261210_030141_16
-20261210_0000131,2026-12-10T08:55:57.000Z,0.7,6.9,41.6398,27.5312,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000131
-20261210_0000128,2026-12-10T08:55:24.000Z,2.9,17.5,-31.23,-70.27,"SAN JUAN, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000128
-aka2026ykfieu,2026-12-10T08:54:45.502Z,1.3,87.1,60.8,-152.203,"51 km WNW of Nikiski, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykfieu
-20261210_0000119,2026-12-10T08:51:49.520Z,1.9,30,35.8509,-4.3908,"STRAIT OF GIBRALTAR",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000119
-aka2026ykffzh,2026-12-10T08:51:43.836Z,1.7,19.2,60.487,-147.789,"48 km NNE of Chenega, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykffzh
-nc75476246,2026-12-10T08:51:30.280Z,1.1,4.6,38.8253,-122.707,"1 km ENE of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476246
-20261210_0000161,2026-12-10T08:49:29.000Z,3.2,20,-57.3,-67.95,"DRAKE PASSAGE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000161
-inpres_20261210084745,2026-12-10T08:47:45.000Z,2.5,105,-31.407,-68.796,"SAN JUAN, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210084745
-ci41588160,2026-12-10T08:46:23.460Z,0.6,12.3,32.9675,-116.2508,"22 km SSW of Ocotillo Wells, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588160
-20261210_0000115,2026-12-10T08:42:52.730Z,1.1,14,46.4224,13.892,"SLOVENIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000115
-20261210_0000118,2026-12-10T08:42:49.000Z,2.5,14.8,-18.63,-71.08,"OFF COAST OF TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000118
-20261210_0000117,2026-12-10T08:38:29.000Z,3.1,213.6,-24.11,-66.98,"SALTA, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000117
-20261210_0000114,2026-12-10T08:35:36.000Z,2.5,33.1,-26.59,-70.64,"ATACAMA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000114
-hv75082907,2026-12-10T08:25:46.390Z,1.8,29.5,19.134,-155.5085,"8 km SSW of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082907
-20261210_0000108,2026-12-10T08:17:47.000Z,3.5,10,-5.34,104.62,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000108
-20261210_0000107,2026-12-10T08:17:30.000Z,3.1,10,30.4,131,"KYUSHU, JAPAN",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000107
-20261210_0000105,2026-12-10T08:14:04.000Z,3.2,16,1.1,97.04,"NIAS REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000105
-20261210_0000112,2026-12-10T08:12:53.190Z,1.3,13.6,39.2534,28.976,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000112
-inpres_20261210081223,2026-12-10T08:12:23.000Z,3.4,192,-24.266,-67.27,"SALTA, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210081223
-20261210_0000169,2026-12-10T08:12:17.000Z,2.5,6,29.549,80.519,"NEPAL-INDIA BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000169
-20261210_0000098,2026-12-10T08:10:29.000Z,3.1,10,-5.33,104.65,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000098
-20261210_0000099,2026-12-10T08:08:48.000Z,3.2,11,-5.38,104.59,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000099
-20261210_0000113,2026-12-10T08:08:08.890Z,3.2,10.2,40.8223,46.3271,"AZERBAIJAN",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000113
-aka2026ykdtyd,2026-12-10T08:07:51.361Z,1.5,150,58.283,-156.185,"53 km SSE of King Salmon, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykdtyd
-20261210_0000100,2026-12-10T08:07:01.000Z,3.1,10,-5.35,104.62,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000100
-20261210_0000095,2026-12-10T08:05:47.000Z,3.2,18.7,-33.18,-72.29,"OFFSHORE VALPARAISO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000095
-hv75082902,2026-12-10T08:04:40.880Z,2.2,9.7,19.231,-155.4382,"5 km NE of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082902
-us6000uhff,2026-12-10T08:04:36.879Z,4.3,19.7,29.8794,80.4532,"7 km WNW of Dhārchula, India",USGS,0,0,https://sismosfera.com/sismo/us6000uhff
-ci41588152,2026-12-10T08:04:31.730Z,1.8,1.8,34.8477,-116.3993,"26 km WNW of Ludlow, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588152
-20261210_0000101,2026-12-10T08:04:25.000Z,3,10,-5.33,104.64,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000101
-geonet_2026p927935,2026-12-10T08:04:03.964Z,2.8,59.1,-39.7524,175.1954,"20 km north-east of Whanganui, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p927935
-20261210_0000096,2026-12-10T08:03:18.210Z,2.5,12.5,35.8482,33.3085,"CYPRUS REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000096
-aka2026ykdoyu,2026-12-10T08:02:03.076Z,1.6,5,63.094,-151.513,"50 km SSE of Denali National Park, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykdoyu
-aka2026ykdlif,2026-12-10T07:57:55.246Z,1.7,5,63.504,-151.034,"34 km E of Denali National Park, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykdlif
-20261210_0000089,2026-12-10T07:51:39.000Z,2.5,120.7,-21.49,-68.45,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000089
-aka2026ykdeet,2026-12-10T07:49:41.950Z,1.6,13,60.338,-141.733,"138 km SSE of McCarthy, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykdeet
-ingv_48309062,2026-12-10T07:43:18.300Z,0.8,12.6,43.2738,12.748,"3 km SW Fossato di Vico (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48309062
-20261210_0000086,2026-12-10T07:42:26.000Z,4.2,14,-1.78,139.05,"NEAR N COAST OF PAPUA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000086
-20261210_0000087,2026-12-10T07:41:28.000Z,3.2,10,-7.96,120.72,"FLORES SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000087
-nc75476241,2026-12-10T07:41:16.900Z,0.8,1.9,38.8362,-122.818,"8 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476241
-20261210_0000090,2026-12-10T07:40:52.020Z,2.6,24,38.2585,21.2773,"GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000090
-us6000uhf7,2026-12-10T07:39:42.678Z,4.9,10,51.5729,176.5344,"269 km ESE of Attu Station, Alaska",USGS,0,0,https://sismosfera.com/sismo/us6000uhf7
-ci41588144,2026-12-10T07:31:57.100Z,0.4,11.2,33.5783,-116.7428,"7 km WNW of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588144
-20261210_0000084,2026-12-10T07:31:03.000Z,2.8,87,-31.8,-67.28,"SAN JUAN, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000084
-20261210_0000081,2026-12-10T07:30:59.710Z,2.1,7,39.4102,39.1032,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000081
-20261210_0000154,2026-12-10T07:29:41.660Z,2.1,9,39.93,23.67,"AEGEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000154
-20261210_0000116,2026-12-10T07:25:10.000Z,0.4,18.5,38.5933,39.0495,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000116
-pr71541243,2026-12-10T07:25:02.060Z,2.3,12.8,17.9023,-66.873,"8 km SSE of Guánica, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541243
-aka2026ykchvf,2026-12-10T07:23:53.103Z,1.8,16.7,60.819,-149.303,"10 km SE of Sunrise, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykchvf
-20261210_0000079,2026-12-10T07:23:35.000Z,3.4,10,-13.43,-71.96,"CENTRAL PERU",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000079
-20261210_0000147,2026-12-10T07:22:26.200Z,2.4,0,35.13,23.55,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000147
-20261210_0000078,2026-12-10T07:19:15.000Z,3.1,10,-8.2,120.55,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000078
-inpres_20261210071712,2026-12-10T07:17:12.000Z,2.6,131,-31.71,-66.606,"LA RIOJA, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210071712
-geonet_2026p927844,2026-12-10T07:15:42.622Z,1.6,5,-43.5949,172.6639,"5 km south of Christchurch, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p927844
-ci41588128,2026-12-10T07:12:38.050Z,0.7,8.2,33.0425,-116.4542,"14 km ESE of Julian, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588128
-20261210_0000110,2026-12-10T07:10:52.000Z,0.7,7,39.7733,33.444,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000110
-20261210_0000106,2026-12-10T07:09:10.000Z,1.2,7.1,39.785,39.0583,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000106
-ci41588120,2026-12-10T07:03:52.180Z,1.2,6.1,35.6803,-117.5477,"13 km ENE of Ridgecrest, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588120
-20261210_0000074,2026-12-10T07:03:42.300Z,2.2,1.7,43.0851,-0.6989,"PYRENEES",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000074
-20261210_0000080,2026-12-10T07:00:55.000Z,4,5,18.625,-103.237,"MICHOACAN, MEXICO",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000080
-20261210_0000170,2026-12-10T06:49:07.400Z,2.4,24,38.24,21.25,"GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000170
-ci41588112,2026-12-10T06:47:43.290Z,2,2.7,36.1772,-118.108,"15 km SW of Olancha, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588112
-20261210_0000091,2026-12-10T06:46:31.400Z,1.1,15.6,39.3044,28.7399,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000091
-geonet_2026p927784,2026-12-10T06:43:39.113Z,1.6,5,-44.1665,168.6778,"40 km south-west of Haast, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p927784
-20261210_0000082,2026-12-10T06:41:56.220Z,1.3,7,37.0168,28.907,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000082
-20261210_0000083,2026-12-10T06:34:22.000Z,1.6,7,35.9983,28.6435,"EASTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000083
-20261210_0000271,2026-12-10T06:33:37.000Z,2.5,18,7.5107,-80.495,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000271
-20261210_0000076,2026-12-10T06:27:30.000Z,0.7,7,38.2557,38.3208,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000076
-ci41588104,2026-12-10T06:27:05.170Z,1.7,11.2,33.8367,-118.5183,"11 km WSW of Manhattan Beach, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588104
-20261210_0000073,2026-12-10T06:21:56.330Z,2.4,6.2,36.5327,-2.8819,"STRAIT OF GIBRALTAR",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000073
-aka2026ykabfs,2026-12-10T06:16:19.990Z,1.2,38.7,61.167,-147.805,"64 km NE of Whittier, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ykabfs
-ci41588096,2026-12-10T06:16:01.150Z,1.2,9.2,36.1787,-118.1072,"15 km SW of Olancha, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588096
-ci41588088,2026-12-10T06:15:16.800Z,1.3,7.8,36.1782,-118.1067,"15 km SW of Olancha, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588088
-us6000uhfh,2026-12-10T06:13:08.037Z,3.8,7,51.4967,-179.9813,"235 km WSW of Adak, Alaska",USGS,0,0,https://sismosfera.com/sismo/us6000uhfh
-ingv_48308722,2026-12-10T06:09:15.360Z,1.1,15.2,41.9703,14.0188,"4 km S Cansano (AQ)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308722
-20261210_0000071,2026-12-10T06:08:58.000Z,3.2,10,13.164,-90.318,"OFFSHORE EL SALVADOR",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000071
-ci41588080,2026-12-10T06:06:41.580Z,0.7,10.6,33.2988,-116.7697,"6 km N of Lake Henshaw, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588080
-20261210_0000269,2026-12-10T06:05:49.000Z,3.5,5,7.414,-80.2512,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000269
-us6000uhfk,2026-12-10T06:05:40.285Z,3.7,14.1,54.1789,-161.1446,"124 km SE of King Cove, Alaska",USGS,0,0,https://sismosfera.com/sismo/us6000uhfk
-ci41588072,2026-12-10T05:58:50.930Z,1.1,3.6,34.2487,-116.9923,"7 km W of Big Bear Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588072
-20261210_0000263,2026-12-10T05:57:51.000Z,3.8,5,7.1783,-78.89,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000263
-20261210_0000070,2026-12-10T05:54:49.340Z,1.9,5.7,39.852,39.0232,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000070
-nc75476221,2026-12-10T05:53:18.070Z,1.3,2,38.8372,-122.7832,"5 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476221
-20261210_0000069,2026-12-10T05:52:34.000Z,2.5,71.2,-28.06,-70.26,"ATACAMA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000069
-20261210_0000072,2026-12-10T05:49:32.050Z,1.2,12,38.9216,26.6411,"NEAR THE COAST OF WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000072
-aka2026yjzdrr,2026-12-10T05:49:29.463Z,2.5,125.5,58.784,-154.671,"73 km S of Kokhanok, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjzdrr
-ingv_48308662,2026-12-10T05:46:45.430Z,1.7,7.6,42.6348,13.2873,"1 km NW Amatrice (RI)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308662
-20261210_0000264,2026-12-10T05:45:15.000Z,2.5,15,7.6713,-81.4103,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000264
-nc75476216,2026-12-10T05:40:14.890Z,1.5,7.5,36.5108,-121.0898,"5 km ESE of Pinnacles, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476216
-ingv_48308592,2026-12-10T05:39:00.780Z,1,12.9,43.2765,12.7498,"2 km SW Fossato di Vico (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308592
-20261210_0000066,2026-12-10T05:35:04.000Z,2.6,24,-33.85,-72.24,"OFFSHORE VALPARAISO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000066
-20261210_0000065,2026-12-10T05:34:48.000Z,3.1,109.8,-20.86,-69.23,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000065
-20261210_0000067,2026-12-10T05:33:01.340Z,1.5,7,40.7065,30.474,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000067
-20261210_0000064,2026-12-10T05:30:12.000Z,2.8,244.4,-21.09,-67.92,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000064
-pr71541233,2026-12-10T05:25:59.170Z,3.3,30.9,18.884,-65.025,"60 km N of Charlotte Amalie, U.S. Virgin Islands",USGS,0,0,https://sismosfera.com/sismo/pr71541233
-mb90218273,2026-12-10T05:24:43.010Z,1.2,10.4,44.4118,-112.8313,"31 km SW of Lima, Montana",USGS,0,0,https://sismosfera.com/sismo/mb90218273
-ci41588064,2026-12-10T05:23:14.640Z,0.6,18.4,33.6245,-116.869,"14 km S of Valle Vista, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588064
-20261210_0000062,2026-12-10T05:21:06.000Z,3.2,10,18.325,96.261,"MYANMAR",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000062
-us6000uhfe,2026-12-10T05:19:12.210Z,4,5.7,51.4833,-179.9775,"235 km WSW of Adak, Alaska",USGS,0,0,https://sismosfera.com/sismo/us6000uhfe
-20261210_0000063,2026-12-10T05:17:04.000Z,4,49.2,18.323,-100.545,"GUERRERO, MEXICO",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000063
-se60506673,2026-12-10T05:16:45.550Z,2.1,8,37.5897,-80.2143,"13 km NW of New Castle, Virginia",USGS,0,0,https://sismosfera.com/sismo/se60506673
-20261210_0000060,2026-12-10T05:14:41.000Z,2.5,107.9,-21.12,-69.1,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000060
-us6000uhet,2026-12-10T05:09:48.093Z,4.9,10,-13.8232,165.3717,"227 km NW of Port-Olry, Vanuatu",USGS,0,0,https://sismosfera.com/sismo/us6000uhet
-aka2026yjxton,2026-12-10T05:07:30.080Z,1.7,2,59.785,-141.367,"96 km WNW of Yakutat, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjxton
-aka2026yjxqhx,2026-12-10T05:03:48.345Z,2.7,59.2,61.188,-150.834,"14 km ENE of Beluga, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjxqhx
-ingv_48308532,2026-12-10T05:01:08.880Z,1.6,27,45.3632,7.8038,"1 km W Cuceglio (TO)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308532
-20261210_0000057,2026-12-10T04:55:01.000Z,2.5,136.9,-21.54,-68.51,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000057
-ingv_48308482,2026-12-10T04:51:37.690Z,1.8,12.8,41.9423,14.0187,"3 km E Rocca Pia (AQ)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308482
-20261210_0000059,2026-12-10T04:48:25.000Z,1.1,7,39.1827,28.1932,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000059
-nc75476211,2026-12-10T04:39:11.590Z,0.7,0.4,38.7785,-122.7205,"3 km W of Anderson Springs, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476211
-20261210_0000123,2026-12-10T04:37:47.000Z,2.5,15,78.242,22.348,"SVALBARD REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000123
-ci41588048,2026-12-10T04:33:17.980Z,1.5,2,34.8477,-116.4017,"26 km WNW of Ludlow, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588048
-20261210_0000054,2026-12-10T04:33:10.000Z,2.9,115.5,-20.09,-69.09,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000054
-20261210_0000052,2026-12-10T04:21:30.000Z,4,2,7.4925,-80.6152,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000052
-20261210_0000051,2026-12-10T04:18:47.000Z,2.7,37.1,-30.08,-71.49,"OFFSHORE COQUIMBO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000051
-20261210_0000139,2026-12-10T04:17:17.100Z,2.4,14,36.04,23.45,"SOUTHERN GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000139
-20261210_0000055,2026-12-10T04:15:19.000Z,0.8,7,39.3867,33.1565,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000055
-aka2026yjwagb,2026-12-10T04:15:14.092Z,2.5,126.6,62.924,-151.25,"53 km NNW of Petersville, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjwagb
-20261210_0000056,2026-12-10T04:14:34.000Z,0.9,7,38.2473,38.1568,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000056
-ci41588040,2026-12-10T04:07:41.590Z,2.1,11.2,33.8617,-118.1233,"1 km NE of Lakewood, CA",USGS,0,56,https://sismosfera.com/sismo/ci41588040
-tx2026yfyfzt,2026-12-10T04:06:24.398Z,1.1,5.3,31.799,-102.014,"22 km SSE of Midland, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yfyfzt
-20261210_0000053,2026-12-10T04:05:04.000Z,0.8,6.5,39.2,28.1997,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000053
-nc75476206,2026-12-10T03:58:16.640Z,0.8,0.9,38.7953,-122.7538,"2 km N of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476206
-20261210_0000049,2026-12-10T03:54:42.770Z,1.5,17.2,39.7666,43.775,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000049
-20261210_0000149,2026-12-10T03:52:36.000Z,3.1,212.4,-22.42,-67.49,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000149
-20261210_0000048,2026-12-10T03:50:15.000Z,3.5,21,13.098,-89.564,"OFFSHORE EL SALVADOR",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000048
-ingv_48308432,2026-12-10T03:44:06.580Z,1.2,9.9,41.9433,14.0178,"3 km E Rocca Pia (AQ)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308432
-geonet_2026p927440,2026-12-10T03:41:46.739Z,2.6,13.7,-39.2312,175.3159,"20 km north-west of Ohakune, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p927440
-aka2026yjuvbx,2026-12-10T03:39:23.861Z,3.4,76.6,61.735,-150.887,"29 km NW of Susitna, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjuvbx
-aka2026yjusdq,2026-12-10T03:35:57.628Z,2.3,153.3,60.086,-153.291,"56 km NE of Pedro Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjusdq
-20261210_0000045,2026-12-10T03:26:35.000Z,0.9,7,37.1052,28.5728,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000045
-20261210_0000042,2026-12-10T03:26:25.860Z,2.8,5.9,35.0989,23.5635,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000042
-20261210_0000047,2026-12-10T03:25:40.000Z,0.8,11.3,38.3398,38.7812,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000047
-20261210_0000044,2026-12-10T03:25:15.020Z,2.1,2.9,35.7403,30.3587,"EASTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000044
-hv75082877,2026-12-10T03:23:56.300Z,1.8,34.9,19.1818,-155.4048,"8 km ESE of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75082877
-20261210_0000077,2026-12-10T03:21:06.030Z,1.3,7,48.009,8.166,"FRANCE-GERMANY BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000077
-20261210_0000039,2026-12-10T03:20:53.000Z,3.3,10,-2.05,120.64,"SULAWESI, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000039
-nc75476196,2026-12-10T03:18:24.080Z,1.2,1.8,38.834,-122.8155,"8 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476196
-20261210_0000041,2026-12-10T03:17:29.540Z,1.4,7,38.3837,27.818,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000041
-ingv_48308412,2026-12-10T03:14:58.810Z,0.4,9.7,42.5987,13.0752,"7 km W Cittareale (RI)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308412
-ci41588032,2026-12-10T03:13:25.990Z,2.1,2.2,34.8457,-116.3973,"26 km WNW of Ludlow, CA",USGS,0,1,https://sismosfera.com/sismo/ci41588032
-20261210_0000040,2026-12-10T03:12:30.040Z,1.2,7.1,38.9458,26.7415,"NEAR THE COAST OF WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000040
-nn00928048,2026-12-10T03:12:20.521Z,1.9,9.2,38.6959,-118.8299,"8 km NW of Walker Lake, Nevada",USGS,0,0,https://sismosfera.com/sismo/nn00928048
-ci41588024,2026-12-10T03:11:39.400Z,1.4,14.7,33.685,-116.7857,"9 km SW of Idyllwild, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588024
-20261210_0000132,2026-12-10T03:09:37.500Z,2.4,24,38.25,21.28,"GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000132
-ci41588016,2026-12-10T03:09:35.040Z,3.8,1.6,34.8465,-116.3995,"26 km WNW of Ludlow, CA",USGS,0,22,https://sismosfera.com/sismo/ci41588016
-20261210_0000046,2026-12-10T02:59:59.670Z,1.6,10.3,37.5393,37.2617,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000046
-ci41588008,2026-12-10T02:59:43.650Z,1.7,6.3,35.7637,-118.0285,"22 km SSW of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588008
-20261210_0000075,2026-12-10T02:57:01.790Z,4.7,10,5.652,96.723,"NORTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000075
-20261210_0000250,2026-12-10T02:50:15.000Z,3.4,6,7.4798,-80.3018,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000250
-20261210_0000033,2026-12-10T02:46:33.490Z,2.8,25,35.6333,29.753,"EASTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000033
-20261210_0000031,2026-12-10T02:42:14.000Z,4,45,14.445,-92.423,"OFFSHORE CHIAPAS, MEXICO",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000031
-20261210_0000032,2026-12-10T02:41:13.030Z,2,11,42.7492,13.2573,"CENTRAL ITALY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000032
-aka2026yjsvta,2026-12-10T02:40:05.491Z,2.7,55.5,60.231,-150.949,"21 km ESE of Kasilof, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjsvta
-20261210_0000035,2026-12-10T02:38:41.730Z,1.6,7.6,38.9415,26.7637,"NEAR THE COAST OF WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000035
-pr71541223,2026-12-10T02:36:40.360Z,1.9,21,18.0137,-66.8013,"1 km WSW of Guayanilla, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541223
-nc75476171,2026-12-10T02:34:32.320Z,1,2.6,38.808,-122.8203,"7 km WNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476171
-nc75476166,2026-12-10T02:30:04.500Z,1.1,2.9,38.8063,-122.8197,"6 km WNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476166
-20261210_0000034,2026-12-10T02:30:03.000Z,1.5,25,35.7705,29.6868,"EASTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000034
-uw714146292,2026-12-10T02:29:54.660Z,2.3,25.4,47.8482,-122.5413,"6 km NNW of Kingston, Washington",USGS,0,8,https://sismosfera.com/sismo/uw714146292
-20261210_0000026,2026-12-10T02:27:58.711Z,3.2,257.1,-37.2253,176.8511,"NORTH ISLAND OF NEW ZEALAND",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000026
-20261210_0000025,2026-12-10T02:25:52.000Z,2.5,34.3,-30.19,-71.99,"OFFSHORE COQUIMBO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000025
-inpres_20261210022500,2026-12-10T02:25:00.000Z,2.7,25,-54.654,-68.518,"TIERRA DEL FUEGO, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261210022500
-aka2026yjsdhg,2026-12-10T02:18:45.822Z,1.8,21.2,61.481,-146.215,"39 km N of Valdez, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjsdhg
-nc75476161,2026-12-10T02:17:28.670Z,1.1,1.8,38.834,-122.8137,"8 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476161
-aka2026yjsavg,2026-12-10T02:15:58.042Z,1.3,1.2,58.241,-155.171,"86 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjsavg
-20261210_0000141,2026-12-10T02:15:58.000Z,2.7,223.9,-23.91,-66.99,"JUJUY, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000141
-20261210_0000016,2026-12-10T02:09:32.000Z,3.7,147.5,-23.34,-68.05,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000016
-20261210_0000030,2026-12-10T02:09:15.270Z,1.4,7,38.9553,26.771,"NEAR THE COAST OF WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000030
-20261210_0000027,2026-12-10T02:07:57.010Z,2.6,17.7,40.3678,45.8654,"AZERBAIJAN",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000027
-us6000uhe5,2026-12-10T02:07:37.210Z,5.1,273,-15.4948,-174.8281,"121 km WNW of Hihifo, Tonga",USGS,0,0,https://sismosfera.com/sismo/us6000uhe5
-ingv_48308332,2026-12-10T02:07:17.190Z,0.5,10.7,42.7478,13.2687,"4 km SW Arquata del Tronto (AP)",INGV,0,0,https://sismosfera.com/sismo/ingv_48308332
-us6000uhe3,2026-12-10T02:06:39.272Z,4.3,69.1,10.1472,-84.3942,"4 km S of Zarcero, Costa Rica",USGS,0,25,https://sismosfera.com/sismo/us6000uhe3
-tx2026yfuglb,2026-12-10T02:06:10.150Z,1.6,3.4,32.11,-101.056,"27 km S of Westbrook, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yfuglb
-20261210_0000029,2026-12-10T02:06:03.190Z,1.2,10.8,38.8877,27.8412,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000029
-20261210_0000015,2026-12-10T02:01:28.120Z,2.7,25,35.6444,29.7133,"EASTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000015
-ci41587992,2026-12-10T02:00:58.350Z,1.2,2.6,35.0108,-118.447,"13 km S of Tehachapi, CA",USGS,0,0,https://sismosfera.com/sismo/ci41587992
-20261210_0000018,2026-12-10T01:54:30.000Z,1.1,7,37.661,36.1562,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000018
-20261210_0000021,2026-12-10T01:45:22.350Z,1.9,7,38.1283,38.5433,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000021
-20261210_0000058,2026-12-10T01:43:08.000Z,2.5,109.8,-22.16,-68.75,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000058
-20261210_0000022,2026-12-10T01:42:51.850Z,1.9,1.2,36.1634,35.9678,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000022
-20261210_0000017,2026-12-10T01:41:21.380Z,1.1,6,39.2458,28.1658,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000017
-20261210_0000019,2026-12-10T01:39:10.140Z,1.4,5.7,37.4887,37.0637,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000019
-aka2026yjqsyg,2026-12-10T01:36:53.930Z,2.8,49.8,60.303,-151.104,"10 km ESE of Kasilof, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjqsyg
-20261210_0000023,2026-12-10T01:31:56.000Z,0.9,7,39.138,40.858,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000023
-20261210_0000111,2026-12-10T01:24:36.900Z,2.8,0,71.138,-7.332,"JAN MAYEN ISLAND REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000111
-20261210_0000014,2026-12-10T01:09:15.520Z,1.7,0,38.2842,-1.792,"SPAIN",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000014
-geonet_2026p927150,2026-12-10T01:05:40.680Z,2.9,5,-39.7912,176.0067,"20 km south-east of Taihape, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p927150
-20261210_0000122,2026-12-10T01:01:29.990Z,2.3,20,39.68,20.64,"GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000122
-jma_6b19fa4271973906912546f2,2026-12-10T01:00:00.000Z,2.8,10,32.3,130.4,"Amakusa y Ashikita, Kumamoto, Japón (JMA)",JMA,0,0,https://sismosfera.com/sismo/jma_6b19fa4271973906912546f2
-nc75476136,2026-12-10T00:58:12.910Z,1,7.7,38.821,-122.786,"5 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476136
-20261210_0000008,2026-12-10T00:55:43.796Z,2,133.5,-37.7531,175.5442,"NORTH ISLAND OF NEW ZEALAND",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000008
-tx2026yfrxgi,2026-12-10T00:54:57.869Z,1.7,5.5,31.618,-104.339,"61 km WNW of Toyah, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yfrxgi
-20261210_0000109,2026-12-10T00:52:25.500Z,3.1,15,78.231,22.267,"SVALBARD REGION",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000109
-20261210_0000007,2026-12-10T00:51:42.000Z,3,4,14.382,-90.102,"GUATEMALA",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000007
-20261210_0000011,2026-12-10T00:49:03.000Z,0.7,7,37.0778,29.209,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000011
-20261210_0000010,2026-12-10T00:46:37.190Z,1.1,14.9,37.3145,36.2721,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000010
-ci41587952,2026-12-10T00:46:34.560Z,1.4,10.9,33.4123,-116.4053,"18 km N of Borrego Springs, CA",USGS,0,0,https://sismosfera.com/sismo/ci41587952
-20261210_0000009,2026-12-10T00:42:46.000Z,2.8,18,28.048,88.242,"WESTERN XIZANG",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000009
-20261210_0000005,2026-12-10T00:41:48.000Z,1.4,11.6,40.8313,31.6293,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000005
-aka2026yjowhz,2026-12-10T00:40:49.184Z,1.1,8.2,60.603,-141.573,"117 km SE of McCarthy, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjowhz
-20261210_0000120,2026-12-10T00:37:21.404Z,2,0,48.6057,-4.8582,"FRANCE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000120
-aka2026yjoniw,2026-12-10T00:30:28.469Z,1.5,15.6,61.723,-148.162,"17 km ESE of Chickaloon, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjoniw
-aka2026yjokhx,2026-12-10T00:26:58.031Z,1.6,15.5,60.607,-141.513,"119 km SE of McCarthy, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjokhx
-20261210_0000006,2026-12-10T00:26:54.620Z,2.9,2.6,35.1588,23.6913,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000006
-geonet_2026p927074,2026-12-10T00:25:19.878Z,1.9,20.4,-40.9101,176.0025,"15 km west of Castlepoint, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p927074
-nc75476121,2026-12-10T00:23:27.400Z,2.2,23.4,37.2808,-118.7913,"23 km SW of Round Valley, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476121
-us6000uhdn,2026-12-10T00:17:23.110Z,4.5,10,35.4048,23.7425,"12 km SE of Kíssamos, Greece",USGS,0,0,https://sismosfera.com/sismo/us6000uhdn
-20261210_0000002,2026-12-10T00:12:57.620Z,2.8,19.2,40.6517,33.0112,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000002
-aka2026yjnugy,2026-12-10T00:08:28.212Z,1.4,1.8,64.965,-147.469,"7 km E of Fox, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjnugy
-20261210_0000001,2026-12-10T00:02:38.939Z,3.2,11.1,35.1572,23.6124,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000001
-uw714146272,2026-12-10T00:01:15.130Z,1.1,11.3,46.181,-122.3085,"31 km NNE of Amboy, Washington",USGS,0,0,https://sismosfera.com/sismo/uw714146272
-20261210_0000104,2026-12-10T00:00:33.900Z,2.7,0,35.11,23.56,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261210_0000104
-20261209_0000299,2026-12-09T23:58:58.550Z,2.7,16,34.8124,25.3168,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000299
-aka2026yjngmf,2026-12-09T23:52:33.985Z,1.7,5,60.701,-147.172,"32 km SW of Tatitlek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjngmf
-inpres_20261209235200,2026-12-09T23:52:00.000Z,2.6,6,-54.601,-68.386,"TIERRA DEL FUEGO, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261209235200
-tx2026yfpsga,2026-12-09T23:49:03.034Z,1.7,6,31.626,-104.34,"61 km S of Whites City, New Mexico",USGS,0,0,https://sismosfera.com/sismo/tx2026yfpsga
-20261209_0000297,2026-12-09T23:47:59.007Z,3.5,205.8,-37.0913,177.0478,"OFF E. COAST OF N. ISLAND, N.Z.",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000297
-us6000uhdh,2026-12-09T23:45:49.493Z,5,10,-30.1991,-177.4924,"Kermadec Islands, New Zealand",USGS,0,0,https://sismosfera.com/sismo/us6000uhdh
-aka2026yjmwim,2026-12-09T23:40:51.118Z,0.5,11.4,60.056,-153.016,"67 km ENE of Pedro Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjmwim
-ci41587936,2026-12-09T23:40:13.250Z,1.1,7.4,33.7907,-116.1645,"9 km NNE of Indio, CA",USGS,0,0,https://sismosfera.com/sismo/ci41587936
-tx2026yfpkag,2026-12-09T23:40:01.676Z,1.6,6,31.765,-103.97,"35 km W of Mentone, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yfpkag
-20261209_0000298,2026-12-09T23:39:59.000Z,2.7,37.6,-36.33,-72.66,"BIO-BIO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000298
-aka2026yjmuop,2026-12-09T23:39:03.040Z,2.1,66.2,57.595,-154.65,"12 km WNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjmuop
-20261209_0000300,2026-12-09T23:38:37.780Z,1.6,12.4,39.2804,25.5858,"AEGEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000300
-aka2026yjmria,2026-12-09T23:35:04.042Z,2.7,34.3,56.874,-153.683,"30 km ESE of Akhiok, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjmria
-20261209_0000312,2026-12-09T23:33:34.596Z,1.9,1.1,50.1052,18.4322,"POLAND",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000312
-ok2026ycqo,2026-12-09T23:30:00.180Z,0.8,7.6,35.7962,-96.652,"5 km N of Stroud, Oklahoma",USGS,0,0,https://sismosfera.com/sismo/ok2026ycqo
-20261209_0000293,2026-12-09T23:28:51.790Z,2.7,57.1,34.6666,34.0384,"CYPRUS REGION",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000293
-aka2026yjmlkw,2026-12-09T23:28:17.219Z,1.6,5,60.515,-143.238,"103 km S of McCarthy, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjmlkw
-20261209_0000294,2026-12-09T23:27:33.020Z,1.4,16,39.252,28.9843,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000294
-20261209_0000292,2026-12-09T23:26:17.000Z,3.4,10,4.12,97.5,"NORTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000292
-20261209_0000296,2026-12-09T23:24:31.340Z,3.3,0.6,35.1784,23.697,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000296
-aka2026yjmdcn,2026-12-09T23:18:43.025Z,2,15.6,61.852,-149.401,"14 km NW of Fishhook, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yjmdcn
-20261209_0000295,2026-12-09T23:18:28.350Z,0.9,13,39.0478,29.7431,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000295
-20261209_0000291,2026-12-09T23:08:44.610Z,2.6,4.7,35.1741,23.6479,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261209_0000291
-nc75476101,2026-12-09T22:59:28.350Z,1.9,10.4,36.0202,-120.953,"4 km W of San Ardo, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476101
-nc75476096,2026-12-09T22:56:11.020Z,0.7,1.8,38.8355,-122.7898,"6 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476096
+geonet_2026p932379,2026-12-11T23:31:53.002Z,2.9,174.4,-39.8509,174.441,"15 km south-west of Waverley, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p932379
+aka2026ynemdp,2026-12-11T23:27:47.987Z,1.7,21,60.521,-147.057,"43 km SSW of Tatitlek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ynemdp
+20261211_0000351,2026-12-11T23:26:57.000Z,3.6,29.6,-32.78,-71.67,"OFFSHORE VALPARAISO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000351
+aka2026ynelhc,2026-12-11T23:26:47.554Z,1.5,11.6,65.251,-149.377,"11 km N of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ynelhc
+ci41589024,2026-12-11T23:26:20.770Z,2.2,3.1,33.5067,-116.7442,"8 km SW of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41589024
+nc75477046,2026-12-11T23:22:34.350Z,1.8,3.5,36.0018,-120.5647,"17 km NW of Parkfield, CA",USGS,0,0,https://sismosfera.com/sismo/nc75477046
+aka2026ynefdx,2026-12-11T23:19:43.515Z,2.1,0.3,61.222,-146.378,"10 km N of Valdez, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ynefdx
+geonet_2026p932354,2026-12-11T23:19:32.276Z,1.2,33.4,-39.7873,176.6727,"20 km south-west of Hastings, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p932354
+pr71541408,2026-12-11T23:18:26.510Z,2.3,16.1,17.9268,-66.9358,"5 km SSW of Guánica, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541408
+20261211_0000349,2026-12-11T23:18:12.000Z,3.4,469,-7.56,122.66,"FLORES SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000349
+aka2026ynedoy,2026-12-11T23:17:54.555Z,2,10.3,65.222,-149.449,"9 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ynedoy
+aka2026yneaxz,2026-12-11T23:14:51.645Z,0.8,11.9,61.653,-148.142,"23 km SE of Chickaloon, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yneaxz
+ci41589008,2026-12-11T23:09:08.760Z,1,24.8,33.3327,-116.9175,"6 km WSW of Palomar Observatory, CA",USGS,0,0,https://sismosfera.com/sismo/ci41589008
+ingv_48319792,2026-12-11T23:09:01.670Z,0.6,10.1,42.4613,13.3925,"8 km E Pizzoli (AQ)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319792
+aka2026yndurl,2026-12-11T23:07:38.427Z,2.1,57.4,61.481,-149.973,"4 km SSW of Big Lake, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yndurl
+20261211_0000352,2026-12-11T23:05:43.800Z,1.7,13.9,37.7708,27.0065,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000352
+aka2026yndqhf,2026-12-11T23:02:34.701Z,1.8,0.1,60.258,-140.562,"91 km NNW of Yakutat, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yndqhf
+aka2026yndotx,2026-12-11T23:01:04.375Z,1.7,5,58.598,-154.034,"89 km NW of Aleneva, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yndotx
+20261211_0000345,2026-12-11T23:00:47.600Z,2.4,9.9,39.1363,28.3055,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000345
+ingv_48319752,2026-12-11T22:54:30.710Z,1.2,5,43.9465,11.9223,"1 km E Santa Sofia (FC)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319752
+aka2026yndgql,2026-12-11T22:51:27.318Z,0.9,5,60.449,-152.693,"72 km NW of Ninilchik, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yndgql
+20261211_0000348,2026-12-11T22:50:14.940Z,1.5,14.4,39.4131,25.855,"AEGEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000348
+aka2026yncxwu,2026-12-11T22:41:22.369Z,2.6,24.2,61.27,-147.54,"60 km S of Glacier View, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yncxwu
+ingv_48319722,2026-12-11T22:39:02.790Z,1.6,8.5,42.7458,12.5242,"3 km S Massa Martana (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319722
+20261211_0000346,2026-12-11T22:38:54.150Z,1.9,14,40.8135,31.6643,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000346
+20261211_0000339,2026-12-11T22:34:25.000Z,3.7,194,0.42,122,"MINAHASA, SULAWESI, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000339
+20261211_0000347,2026-12-11T22:34:04.360Z,1,7,38.2312,39.3718,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000347
+nc75477031,2026-12-11T22:30:21.340Z,1.7,1.1,39.629,-123.2293,"18 km S of Covelo, CA",USGS,0,0,https://sismosfera.com/sismo/nc75477031
+20261211_0000343,2026-12-11T22:28:00.080Z,1.2,9.7,38.0915,38.4468,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000343
+us7000u5qz,2026-12-11T22:22:57.892Z,2.3,9.4,31.6243,-104.4451,"61 km S of Whites City, New Mexico",USGS,0,0,https://sismosfera.com/sismo/us7000u5qz
+20261211_0000337,2026-12-11T22:18:32.600Z,2.1,3.4,37.539,-25.226,"AZORES ISLANDS, PORTUGAL",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000337
+20261211_0000333,2026-12-11T22:14:54.800Z,3,20,38.2535,21.2338,"GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000333
+aka2026yncals,2026-12-11T22:14:19.528Z,1.4,5,58.065,-154.527,"55 km N of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yncals
+ingv_48319682,2026-12-11T22:11:46.970Z,1.4,21.8,43.108,13.3742,"2 km W Sant'Angelo in Pontano (MC)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319682
+20261211_0000342,2026-12-11T22:11:37.160Z,1.6,7,37.807,36.185,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000342
+20261211_0000338,2026-12-11T22:10:18.130Z,1.7,7,37.1152,32.1012,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000338
+uu80167566,2026-12-11T22:09:53.440Z,1.5,3.9,38.4887,-112.8977,"14 km NE of Milford, Utah",USGS,0,0,https://sismosfera.com/sismo/uu80167566
+ingv_48319652,2026-12-11T22:08:04.950Z,1.4,9.9,43.6782,10.2303,"Costa Toscana settentrionale (Massa-Carrara, Lucca, Pisa)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319652
+20261211_0000340,2026-12-11T21:59:26.000Z,2.6,148.2,-22.43,-68.18,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000340
+pr71541403,2026-12-11T21:53:20.990Z,2.7,61.8,18.1502,-67.2842,"13 km NW of Puerto Real, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541403
+uu80167561,2026-12-11T21:53:01.080Z,0.8,1.6,41.3357,-112.651,"47 km W of Plain City, Utah",USGS,0,0,https://sismosfera.com/sismo/uu80167561
+nc75477021,2026-12-11T21:52:35.610Z,1.4,2.6,38.815,-122.8167,"7 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75477021
+uw714148172,2026-12-11T21:52:07.080Z,1.5,8.7,46.7693,-121.0972,"13 km WSW of Nile, Washington",USGS,0,0,https://sismosfera.com/sismo/uw714148172
+pr71541388,2026-12-11T21:50:56.030Z,2.2,13.5,17.9615,-66.9348,"3 km WSW of Guánica, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541388
+ssn_mx_20261211_154837_40,2026-12-11T21:48:37.000Z,4,10,17.66,-104.297,"145 km al Suroeste de Tecoman, Colima, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_154837_40
+20261211_0000329,2026-12-11T21:43:27.790Z,1.8,7,38.0437,37.7122,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000329
+20261211_0000327,2026-12-11T21:39:59.410Z,1.9,9.8,40.831,31.701,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000327
+nc75477016,2026-12-11T21:30:59.340Z,0.8,0.6,38.8045,-122.7693,"3 km NNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75477016
+uw714148122,2026-12-11T21:30:43.800Z,1.4,0.1,46.8903,-123.8005,"7 km SSW of Cosmopolis, Washington",USGS,0,0,https://sismosfera.com/sismo/uw714148122
+nc75477011,2026-12-11T21:27:47.870Z,0.6,1.8,38.85,-122.845,"11 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75477011
+geonet_2026p932145,2026-12-11T21:26:57.237Z,2.7,5,-43.0411,171.6945,"10 km south-east of Arthur's Pass, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p932145
+20261211_0000326,2026-12-11T21:23:21.440Z,1.5,12.9,40.8237,31.681,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000326
+geonet_2026p932136,2026-12-11T21:22:31.074Z,1.8,25.7,-39.8433,176.9556,"20 km south-east of Hastings, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p932136
+20261211_0000325,2026-12-11T21:19:15.000Z,2.5,110.1,-22.36,-68.74,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000325
+geonet_2026p932129,2026-12-11T21:18:32.016Z,2.2,5,-43.0447,171.7052,"15 km south-east of Arthur's Pass, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p932129
+nc75477006,2026-12-11T21:12:46.150Z,0.7,1.9,38.8317,-122.7918,"6 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75477006
+aka2026ymzqnm,2026-12-11T21:02:51.597Z,2.4,119.8,63.282,-150.349,"71 km W of Cantwell, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymzqnm
+20261211_0000323,2026-12-11T21:01:12.000Z,3,24,7.914,-82.8479,"SOUTH OF PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000323
+20261211_0000332,2026-12-11T21:00:19.780Z,1.5,1.1,36.9109,-7.5194,"STRAIT OF GIBRALTAR",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000332
+nc75477001,2026-12-11T20:59:29.950Z,1.5,11,38.0142,-122.7025,"1 km WSW of Lagunitas-Forest Knolls, CA",USGS,0,0,https://sismosfera.com/sismo/nc75477001
+ci41588984,2026-12-11T20:58:51.140Z,0.8,10.9,33.2973,-116.769,"6 km N of Lake Henshaw, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588984
+ci41588976,2026-12-11T20:55:38.550Z,0.4,12,33.2405,-116.6497,"5 km SSW of Warner Springs, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588976
+20261211_0000322,2026-12-11T20:52:31.570Z,1.1,12.4,40.8312,31.6912,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000322
+ci41588968,2026-12-11T20:48:52.460Z,1.7,10.5,33.2388,-116.6673,"6 km SSW of Warner Springs, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588968
+20261211_0000319,2026-12-11T20:48:32.970Z,2.6,8.8,38.7725,14.1265,"SICILY, ITALY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000319
+20261211_0000321,2026-12-11T20:47:40.000Z,0.9,7,39.2503,28.1127,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000321
+20261211_0000320,2026-12-11T20:39:21.590Z,1.7,11.5,35.9391,27.3371,"DODECANESE ISLANDS, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000320
+20261211_0000318,2026-12-11T20:36:29.000Z,1.3,7,39.2057,28.1792,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000318
+20261211_0000313,2026-12-11T20:32:01.000Z,3.5,19,9.6657,-84.8694,"COSTA RICA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000313
+ci41588952,2026-12-11T20:31:57.590Z,1.2,4.3,32.9063,-116.947,"6 km NNW of Lakeside, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588952
+20261211_0000316,2026-12-11T20:31:51.000Z,2.9,10,26.95,89.113,"INDIA-BANGLADESH BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000316
+ingv_48319552,2026-12-11T20:30:41.000Z,0.8,11.1,42.7622,13.0003,"5 km N Cascia (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319552
+uu80167556,2026-12-11T20:30:19.620Z,1.5,3.2,38.4757,-112.896,"13 km NE of Milford, Utah",USGS,0,0,https://sismosfera.com/sismo/uu80167556
+geonet_2026p932020,2026-12-11T20:20:23.924Z,1.8,43.3,-38.2472,177.4953,"10 km north of Matawai, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p932020
+nc75476981,2026-12-11T20:18:48.440Z,2,1.8,36.5615,-121.1742,"4 km NW of Pinnacles, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476981
+aka2026ymycao,2026-12-11T20:16:10.619Z,1.5,8.8,57.94,-154.706,"43 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymycao
+nc75476976,2026-12-11T20:15:38.520Z,0.8,1.7,38.8497,-122.8457,"11 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476976
+20261211_0000311,2026-12-11T20:13:20.055Z,2.6,32.5,34.5978,26.4203,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000311
+20261211_0000310,2026-12-11T20:13:00.000Z,3.6,41,-9.09,-79.24,"OFF COAST OF NORTHERN PERU",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000310
+nc75476971,2026-12-11T20:12:15.190Z,1.1,2.1,38.8203,-122.8425,"9 km WNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476971
+aka2026ymxwgi,2026-12-11T20:09:33.497Z,2.9,48.4,62.024,-149.838,"15 km S of Susitna North, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymxwgi
+20261211_0000309,2026-12-11T20:08:09.530Z,2.2,34,28.992,-14.5561,"CANARY ISLANDS, SPAIN REGION",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000309
+aka2026ymxval,2026-12-11T20:08:07.711Z,3.4,5,65.157,-149.439,"4 km W of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymxval
+20261211_0000314,2026-12-11T20:00:09.440Z,1.5,7,38.048,37.7063,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000314
+geonet_2026p931981,2026-12-11T19:59:45.724Z,2.4,5,-44.3955,168.0346,"30 km north of Milford Sound, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931981
+20261211_0000307,2026-12-11T19:57:03.190Z,1.2,16.7,40.8387,31.743,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000307
+20261211_0000306,2026-12-11T19:55:22.000Z,0.9,11.4,40.7467,31.6598,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000306
+aka2026ymxbrc,2026-12-11T19:45:46.027Z,2.7,135.6,60.206,-152.983,"73 km E of Port Alsworth, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymxbrc
+us7000u5pp,2026-12-11T19:44:37.487Z,4.1,52.4,51.642,176.9357,"289 km ESE of Attu Station, Alaska",USGS,0,0,https://sismosfera.com/sismo/us7000u5pp
+20261211_0000304,2026-12-11T19:44:30.000Z,3.2,10,32.8,130.8,"KYUSHU, JAPAN",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000304
+geonet_2026p931947,2026-12-11T19:41:50.432Z,2.3,5,-38.6537,176.0835,"5 km north of Taupo, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931947
+nc75476966,2026-12-11T19:39:59.180Z,0.8,1.7,38.7893,-122.7695,"2 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476966
+ci10262614,2026-12-11T19:39:45.060Z,0.4,13.2,33.564,-116.6302,"4 km ENE of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci10262614
+ci41588936,2026-12-11T19:39:13.010Z,1.8,9.6,32.9115,-115.9642,"20 km N of Ocotillo, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588936
+uw714147952,2026-12-11T19:32:16.650Z,1.8,0.5,44.5447,-122.8375,"5 km E of Lebanon, Oregon",USGS,0,0,https://sismosfera.com/sismo/uw714147952
+ci41588912,2026-12-11T19:30:19.610Z,1.8,1.3,33.8435,-117.494,"5 km SSE of Home Gardens, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588912
+20261211_0000298,2026-12-11T19:29:52.000Z,2.7,170,-2.26,127.97,"CERAM SEA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000298
+20261211_0000296,2026-12-11T19:27:23.000Z,4.2,10,22.529,85.657,"JHARKHAND, INDIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000296
+ssn_mx_20261211_132259_28,2026-12-11T19:22:59.000Z,2.8,12.9,22.999,-109.736,"7 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_132259_28
+aka2026ymwdbw,2026-12-11T19:17:26.909Z,1.9,5,65.226,-149.402,"8 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymwdbw
+20261211_0000301,2026-12-11T19:16:52.460Z,1.4,13.8,40.8303,31.6708,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000301
+us7000u5pa,2026-12-11T19:14:57.393Z,5,229,-37.1473,176.7889,"74 km NNE of Maketu, New Zealand",USGS,0,0,https://sismosfera.com/sismo/us7000u5pa
+nc75476956,2026-12-11T19:13:54.650Z,1.7,1.8,38.7747,-122.7095,"2 km W of Anderson Springs, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476956
+ci41588904,2026-12-11T19:13:53.270Z,1.8,11.5,33.8537,-118.4933,"8 km WSW of Manhattan Beach, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588904
+ci41588896,2026-12-11T19:12:50.920Z,1.7,2.7,33.2535,-115.6387,"11 km W of Niland, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588896
+20261211_0000297,2026-12-11T19:09:52.190Z,1.6,7,37.0003,29.05,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000297
+ci41588888,2026-12-11T19:09:29.080Z,0.9,4.2,35.882,-117.7017,"19 km ESE of Little Lake, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588888
+20261211_0000299,2026-12-11T19:07:01.030Z,1.4,12.6,40.8268,31.6963,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000299
+20261211_0000302,2026-12-11T19:04:37.000Z,1.6,7,40.6737,35.2958,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000302
+20261211_0000292,2026-12-11T19:04:02.060Z,1.7,13.2,28.5484,-17.8519,"CANARY ISLANDS, SPAIN REGION",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000292
+us7000u5p8,2026-12-11T19:02:14.164Z,4.7,35,-20.8535,169.231,"145 km S of Isangel, Vanuatu",USGS,0,0,https://sismosfera.com/sismo/us7000u5p8
+ingv_48319402,2026-12-11T18:58:41.000Z,0.6,6,43.0188,13.0188,"3 km NE Monte Cavallo (MC)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319402
+pr71541373,2026-12-11T18:56:00.750Z,2.1,11.3,17.9297,-66.8417,"7 km SE of Maria Antonia, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541373
+tx2026yixcez,2026-12-11T18:44:57.650Z,2.4,7.1,28.865,-98.928,"16 km E of Pearsall, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yixcez
+20261211_0000294,2026-12-11T18:44:17.000Z,1.1,14.3,40.8288,31.6917,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000294
+20261211_0000291,2026-12-11T18:43:58.000Z,3.3,15,7.6435,-81.4833,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000291
+20261211_0000290,2026-12-11T18:39:36.000Z,2.5,5,27.589,91.317,"BHUTAN",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000290
+ingv_48319322,2026-12-11T18:39:02.430Z,1.2,13.6,44.6123,7.2403,"5 km NW Frassino (CN)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319322
+nc75476931,2026-12-11T18:38:35.550Z,1.3,1.8,38.8355,-122.7885,"6 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476931
+geonet_2026p931828,2026-12-11T18:38:24.946Z,1.8,5,-39.1516,175.6321,"20 km south-west of Turangi, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931828
+ingv_48319272,2026-12-11T18:34:12.210Z,0.9,13.3,43.3642,12.7012,"1 km W Costacciaro (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319272
+20261211_0000293,2026-12-11T18:31:59.000Z,0.9,11.7,40.835,31.6902,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000293
+ingv_48319252,2026-12-11T18:31:28.590Z,1.8,12.3,42.9902,13.0092,"1 km SE Monte Cavallo (MC)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319252
+20261211_0000287,2026-12-11T18:31:25.000Z,3.8,10,1.29,121.24,"MINAHASA, SULAWESI, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000287
+ingv_48319192,2026-12-11T18:30:47.870Z,0.5,10.6,43.3027,12.6727,"6 km SW Sigillo (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319192
+aka2026ymuoca,2026-12-11T18:30:10.258Z,2,58,61.642,-150.281,"16 km NE of Susitna, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymuoca
+20261211_0000286,2026-12-11T18:22:40.000Z,3.2,89.8,-19.91,-69.28,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000286
+20261211_0000288,2026-12-11T18:12:05.030Z,1.1,15.2,40.843,31.697,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000288
+20261211_0000285,2026-12-11T18:11:10.100Z,2.2,15,40.273,20.118,"ALBANIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000285
+20261211_0000289,2026-12-11T18:07:48.000Z,1.6,9.2,40.869,34.3603,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000289
+tx2026yivtbg,2026-12-11T18:04:12.917Z,2.4,6.8,32.005,-103.835,"33 km SE of Malaga, New Mexico",USGS,0,0,https://sismosfera.com/sismo/tx2026yivtbg
+20261211_0000284,2026-12-11T18:01:59.000Z,3,33,7.65,126.59,"MINDANAO, PHILIPPINES",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000284
+20261211_0000281,2026-12-11T18:00:05.000Z,3.3,10,-7.78,120.5,"FLORES SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000281
+nc75476916,2026-12-11T17:53:08.190Z,1.9,8.1,35.957,-120.5133,"10 km NW of Parkfield, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476916
+20261211_0000283,2026-12-11T17:49:17.540Z,1.4,12.4,38.0679,36.6018,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000283
+geonet_2026p931734,2026-12-11T17:48:17.952Z,1.8,11.9,-41.6681,174.2022,"10 km east of Seddon, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931734
+ci41588864,2026-12-11T17:45:39.700Z,2.2,10.6,33.8645,-118.4998,"9 km WSW of Manhattan Beach, CA",USGS,0,2,https://sismosfera.com/sismo/ci41588864
+20261211_0000279,2026-12-11T17:45:38.750Z,2.3,22.6,39.9273,40.7567,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000279
+20261211_0000277,2026-12-11T17:44:37.200Z,2.3,8.6,40.842,34.392,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000277
+20261211_0000282,2026-12-11T17:39:46.000Z,2.7,13,-8.34,116.85,"LOMBOK REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000282
+nc75476911,2026-12-11T17:35:34.710Z,1,1,38.8175,-122.818,"7 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476911
+aka2026ymsrrq,2026-12-11T17:34:20.640Z,1.1,5,58.243,-155.098,"84 km NNW of Karluk, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymsrrq
+ingv_48319082,2026-12-11T17:33:20.080Z,1.6,11.7,42.9917,13.1053,"5 km S Fiordimonte (MC)",INGV,0,0,https://sismosfera.com/sismo/ingv_48319082
+20261211_0000274,2026-12-11T17:28:57.000Z,2.6,132.4,-21.03,-68.57,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000274
+20261211_0000272,2026-12-11T17:13:12.224Z,3.1,149.7,-38.5967,175.7887,"NORTH ISLAND OF NEW ZEALAND",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000272
+nc75476901,2026-12-11T17:03:25.900Z,1.1,0.3,38.7932,-122.7955,"4 km WNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476901
+20261211_0000273,2026-12-11T17:02:55.140Z,1.1,7.2,38.9488,28.8225,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000273
+ci41588856,2026-12-11T17:02:42.940Z,1.1,3.3,32.6083,-116.9823,"7 km ESE of Chula Vista, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588856
+nc75476896,2026-12-11T16:59:42.950Z,0.8,2.2,38.7833,-122.7567,"1 km N of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476896
+geonet_2026p931635,2026-12-11T16:55:20.001Z,2.7,246.7,-37.0692,176.8788,"90 km east of Whangamata, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931635
+20261211_0000270,2026-12-11T16:46:00.850Z,1.2,11.6,40.8397,31.697,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000270
+ci41588848,2026-12-11T16:35:15.830Z,1,17.5,34.037,-117.0322,"1 km ENE of Yucaipa, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588848
+us7000u5m4,2026-12-11T16:24:55.582Z,4.9,88.8,4.3731,125.8271,"120 km SSE of Sarangani, Philippines",USGS,0,0,https://sismosfera.com/sismo/us7000u5m4
+tx2026yiskgq,2026-12-11T16:23:27.147Z,2.2,8,28.77,-99.039,"14 km SSE of Pearsall, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yiskgq
+uu80167541,2026-12-11T16:21:20.970Z,2.9,2,41.5643,-109.873,"2 km NNW of Little America, Wyoming",USGS,0,0,https://sismosfera.com/sismo/uu80167541
+aka2026ymqfsf,2026-12-11T16:20:42.108Z,1.8,2.6,61.23,-146.359,"11 km N of Valdez, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymqfsf
+20261211_0000268,2026-12-11T16:17:19.000Z,0.8,7,38.0822,38.4327,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000268
+aka2026ymqbyw,2026-12-11T16:17:05.511Z,1.4,113.8,60.208,-152.908,"71 km WNW of Ninilchik, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymqbyw
+aka2026ympyub,2026-12-11T16:12:35.834Z,1.2,93.9,61.521,-151.784,"56 km SSW of Skwentna, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ympyub
+ci41588824,2026-12-11T16:11:41.000Z,0.1,6.9,33.5365,-116.705,"4 km SW of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588824
+aka2026ympuhh,2026-12-11T16:08:35.801Z,1.9,2.8,65.23,-149.458,"10 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ympuhh
+20261211_0000266,2026-12-11T16:03:55.070Z,3.1,16.1,42.7673,13.6068,"CENTRAL ITALY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000266
+ingv_48318752,2026-12-11T16:03:38.160Z,1.5,28,42.7822,13.6027,"5 km SW Folignano (AP)",INGV,0,0,https://sismosfera.com/sismo/ingv_48318752
+ingv_48318732,2026-12-11T16:03:06.520Z,1.7,25,42.7518,13.6067,"5 km W Civitella del Tronto (TE)",INGV,0,0,https://sismosfera.com/sismo/ingv_48318732
+aka2026ympqjz,2026-12-11T16:02:42.973Z,4,13.3,51.588,177.198,"Rat Islands, Aleutian Islands, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ympqjz
+aka2026ympotg,2026-12-11T16:00:59.534Z,2.3,15.2,65.226,-149.45,"9 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ympotg
+geonet_2026p931521,2026-12-11T15:54:56.712Z,2.2,44.7,-40.3751,176.0353,"20 km south of Dannevirke, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931521
+us7000u5ly,2026-12-11T15:53:29.259Z,4.7,70,37.2411,142.1856,"104 km E of Tomioka, Japan",USGS,0,0,https://sismosfera.com/sismo/us7000u5ly
+geonet_2026p931513,2026-12-11T15:50:08.710Z,1.8,165.9,-37.9062,176.4672,"30 km north-east of Rotorua, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931513
+ingv_48318562,2026-12-11T15:45:27.720Z,1.7,11,42.761,13.5895,"6 km W Civitella del Tronto (TE)",INGV,0,0,https://sismosfera.com/sismo/ingv_48318562
+20261211_0000258,2026-12-11T15:42:19.000Z,2.5,10,-8.05,120.4,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000258
+20261211_0000260,2026-12-11T15:40:49.000Z,3.1,32,19.27,121.12,"BABUYAN ISL REGION, PHILIPPINES",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000260
+ingv_48318502,2026-12-11T15:39:48.670Z,0.9,10.8,42.8837,12.9092,"2 km W Sellano (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48318502
+20261211_0000256,2026-12-11T15:34:30.000Z,3.2,10,37.3,136.7,"NEAR WEST COAST OF HONSHU, JAPAN",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000256
+inpres_20261211153122,2026-12-11T15:31:22.000Z,2.9,142,-28.355,-67.482,"LA RIOJA, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261211153122
+aka2026ymonom,2026-12-11T15:29:47.918Z,3,133.6,57.951,-156.059,"83 km ESE of Egegik, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymonom
+ci41588816,2026-12-11T15:22:45.140Z,0.5,10,33.4863,-116.7502,"10 km SW of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588816
+20261211_0000259,2026-12-11T15:22:26.000Z,2.7,10,-8.22,120.36,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000259
+20261211_0000252,2026-12-11T15:20:11.810Z,2.8,13.8,40.8173,31.6813,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000252
+ingv_48318322,2026-12-11T15:19:18.510Z,0.9,6.9,43.4433,12.465,"2 km E Pietralunga (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48318322
+aka2026ymobpz,2026-12-11T15:15:51.336Z,2.3,5,63.089,-151.486,"51 km SSE of Denali National Park, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymobpz
+ingv_48318212,2026-12-11T15:15:12.650Z,0.9,9.4,43.0655,12.7208,"3 km W Valtopina (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48318212
+hv75083557,2026-12-11T15:14:14.290Z,2,35,19.071,-155.382,"17 km SE of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083557
+20261211_0000251,2026-12-11T15:13:29.600Z,3.5,3.8,34.4456,26.4964,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000251
+aka2026ymnvgr,2026-12-11T15:08:44.912Z,2.6,5,58.616,-151.267,"88 km SSE of Port Graham, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymnvgr
+ci41588800,2026-12-11T15:03:15.560Z,1.4,17.4,33.6927,-116.7062,"5 km SSE of Idyllwild, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588800
+ci41588792,2026-12-11T15:02:28.910Z,1.4,9.6,34.9045,-119.6115,"26 km SW of Maricopa, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588792
+20261211_0000257,2026-12-11T15:01:59.530Z,1.1,7,38.2035,38.6928,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000257
+20261211_0000250,2026-12-11T14:59:48.000Z,3.2,123.2,-21.94,-68.62,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000250
+20261211_0000249,2026-12-11T14:58:55.230Z,2.9,14.4,40.8222,31.6697,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000249
+20261211_0000248,2026-12-11T14:55:57.000Z,2.6,107.6,-22.12,-68.6,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000248
+aka2026ymnime,2026-12-11T14:53:46.912Z,1.7,11.2,65.226,-149.376,"8 km N of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymnime
+nc75476886,2026-12-11T14:50:17.720Z,0.9,1.4,38.8102,-122.7863,"4 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476886
+aka2026ymnbus,2026-12-11T14:46:05.828Z,1.9,4.6,65.229,-149.469,"10 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymnbus
+20261211_0000247,2026-12-11T14:43:22.600Z,2.5,9,35.14,23.54,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000247
+aka2026ymmyyo,2026-12-11T14:42:53.110Z,2.9,10.9,56.858,-155.817,"100 km W of Akhiok, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymmyyo
+20261211_0000246,2026-12-11T14:42:20.680Z,1.2,7,39.2912,30.4655,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000246
+20261211_0000242,2026-12-11T14:39:55.000Z,4.3,220.7,-19.22,-67.83,"ORURO, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000242
+20261211_0000245,2026-12-11T14:30:38.670Z,2,7.7,42.4257,12.5867,"CENTRAL ITALY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000245
+20261211_0000243,2026-12-11T14:29:52.980Z,1.2,12.6,40.8263,31.7052,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000243
+ci41588784,2026-12-11T14:21:14.240Z,1.8,2.1,34.9268,-119.1808,"9 km NNW of Pine Mountain Club, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588784
+nc75476866,2026-12-11T14:16:51.020Z,0.8,2.5,38.798,-122.81,"5 km WNW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476866
+uw714147702,2026-12-11T14:11:47.220Z,1.5,24.8,47.5903,-122.5878,"1 km NE of Enetai, Washington",USGS,0,0,https://sismosfera.com/sismo/uw714147702
+aka2026ymlwvj,2026-12-11T14:10:22.309Z,1.7,5,61.211,-147.753,"66 km S of Glacier View, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymlwvj
+aka2026ymluhx,2026-12-11T14:07:28.124Z,1.9,89.7,60.802,-152.142,"48 km WNW of Nikiski, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymluhx
+20261211_0000238,2026-12-11T14:06:20.000Z,1.4,7,38.3868,42.5977,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000238
+geonet_2026p931309,2026-12-11T14:03:05.961Z,1.8,33.9,-39.8235,176.702,"20 km south-west of Hastings, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931309
+aka2026ymlpxa,2026-12-11T14:02:22.288Z,1.8,5,62.721,-149.601,"39 km NE of Chase, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymlpxa
+20261211_0000236,2026-12-11T13:59:01.000Z,0.7,15.3,40.8278,31.6842,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000236
+tx2026yinnxc,2026-12-11T13:56:51.242Z,1.7,8.6,31.54,-104.134,"40 km NW of Toyah, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yinnxc
+20261211_0000235,2026-12-11T13:54:29.000Z,2.1,10,-25.986,29.104,"SOUTH AFRICA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000235
+tx2026yinfxl,2026-12-11T13:48:44.988Z,1.8,8,31.539,-104.128,"40 km NW of Toyah, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yinfxl
+20261211_0000234,2026-12-11T13:46:05.110Z,3.1,4.3,43.4097,14.2173,"ADRIATIC SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000234
+aka2026ymlbcg,2026-12-11T13:45:18.533Z,1.7,7.1,64.75,-149.106,"16 km N of Four Mile Road, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymlbcg
+20261211_0000224,2026-12-11T13:43:29.000Z,3,7,5.7,125.28,"MINDANAO, PHILIPPINES",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000224
+uw714147692,2026-12-11T13:40:52.090Z,1.6,25.4,47.765,-122.453,"5 km SE of Kingston, Washington",USGS,0,0,https://sismosfera.com/sismo/uw714147692
+20261211_0000275,2026-12-11T13:38:49.850Z,4.2,561,-23.0864,179.1437,"SOUTH OF FIJI ISLANDS",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000275
+aka2026ymktrt,2026-12-11T13:36:45.680Z,1.9,10,65.238,-149.397,"10 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymktrt
+geonet_2026p931262,2026-12-11T13:36:40.145Z,2,13.3,-40.0283,175.5771,"10 km south of Hunterville, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931262
+geonet_2026p931255,2026-12-11T13:32:46.126Z,2.3,88.7,-38.6244,176.1223,"5 km north-east of Taupo, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931255
+ssn_mx_20261211_072905_40,2026-12-11T13:29:05.000Z,4,60.7,18.564,-101.004,"13 km al Suroeste de Huetamo, Michoacán, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_072905_40
+20261211_0000220,2026-12-11T13:24:58.000Z,3,14,-9.25,119.84,"SUMBA REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000220
+20261211_0000217,2026-12-11T13:24:12.030Z,3.4,129.1,45.5541,26.6212,"ROMANIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000217
+20261211_0000218,2026-12-11T13:21:23.000Z,2.8,10,-8.06,120.4,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000218
+us7000u5lg,2026-12-11T13:20:00.264Z,5.1,10,51.6345,179.9356,"238 km W of Adak, Alaska",USGS,1,0,https://sismosfera.com/sismo/us7000u5lg
+aka2026ymkems,2026-12-11T13:19:24.819Z,1.6,94.9,59.994,-152.246,"29 km W of Happy Valley, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymkems
+20261211_0000216,2026-12-11T13:17:31.523Z,2.8,12,-37.9036,179.5473,"OFF E. COAST OF N. ISLAND, N.Z.",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000216
+ingv_48317302,2026-12-11T13:10:31.650Z,0.8,6,43.3273,12.5812,"3 km S Gubbio (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48317302
+20261211_0000222,2026-12-11T13:03:07.830Z,1.5,4.2,40.649,27.5903,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000222
+20261211_0000215,2026-12-11T13:01:42.120Z,3.2,1.9,35.0463,23.5835,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000215
+20261211_0000208,2026-12-11T13:00:13.710Z,1.1,0,46.0648,13.6531,"SLOVENIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000208
+us7000u5ld,2026-12-11T12:58:22.665Z,5,89,41.6642,141.998,"77 km ENE of Mutsu, Japan",USGS,0,0,https://sismosfera.com/sismo/us7000u5ld
+aka2026ymjmbe,2026-12-11T12:57:57.479Z,1.6,9.2,65.246,-149.446,"11 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymjmbe
+20261211_0000211,2026-12-11T12:53:39.000Z,0.6,6.8,40.8628,31.7017,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000211
+aka2026ymjgve,2026-12-11T12:51:56.670Z,1.8,54.4,61.934,-150.45,"30 km NW of Willow, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymjgve
+hv75083522,2026-12-11T12:51:43.640Z,2.3,27.9,19.4417,-155.2335,"0 km SSE of Volcano, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083522
+20261211_0000210,2026-12-11T12:51:30.820Z,1.7,10.5,40.8113,31.6445,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000210
+20261211_0000212,2026-12-11T12:50:19.000Z,4.2,30,18.35,120.7,"LUZON, PHILIPPINES",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000212
+nc75476861,2026-12-11T12:47:26.200Z,2.5,7.4,36.5828,-121.213,"8 km NW of Pinnacles, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476861
+ingv_48317112,2026-12-11T12:46:58.870Z,1.8,10,38.7302,14.1467,"Tirreno Meridionale [Mare]",INGV,0,0,https://sismosfera.com/sismo/ingv_48317112
+20261211_0000204,2026-12-11T12:43:02.640Z,1.6,5,39.4325,39.1162,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000204
+20261211_0000214,2026-12-11T12:38:33.590Z,4.6,18.8,-10.924,165.684,"SANTA CRUZ ISLANDS",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000214
+20261211_0000206,2026-12-11T12:34:15.000Z,1.2,6.9,38.2103,38.7798,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000206
+aka2026ymirko,2026-12-11T12:34:10.772Z,2.1,34.4,61.569,-149.997,"5 km NNW of Big Lake, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymirko
+ci41588768,2026-12-11T12:34:03.470Z,0.7,15.7,33.657,-116.6918,"10 km SSE of Idyllwild, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588768
+aka2026ymiqpj,2026-12-11T12:33:10.650Z,1.8,76.4,60.18,-151.703,"14 km N of Ninilchik, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymiqpj
+nc75476846,2026-12-11T12:30:57.290Z,1.1,1.3,38.7878,-122.7337,"2 km ENE of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476846
+20261211_0000202,2026-12-11T12:22:48.000Z,1,7,38.933,26.7653,"NEAR THE COAST OF WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000202
+us7000u5l9,2026-12-11T12:22:31.722Z,4.3,91.6,36.2849,71.1404,"56 km SW of Ashkāsham, Afghanistan",USGS,0,0,https://sismosfera.com/sismo/us7000u5l9
+aka2026ymiglp,2026-12-11T12:21:37.072Z,2.4,51.3,58.696,-152.583,"73 km NNE of Aleneva, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymiglp
+inpres_20261211122002,2026-12-11T12:20:02.000Z,2.5,19,-31.573,-67.884,"SAN JUAN, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261211122002
+ingv_48316782,2026-12-11T12:15:50.500Z,1.9,10,38.7542,14.2105,"Tirreno Meridionale [Mare]",INGV,0,0,https://sismosfera.com/sismo/ingv_48316782
+20261211_0000207,2026-12-11T12:15:09.000Z,2.7,14,7.5787,-80.7897,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000207
+aka2026ymhvtg,2026-12-11T12:09:19.708Z,1.6,7.9,65.226,-149.436,"9 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymhvtg
+20261211_0000197,2026-12-11T12:02:58.850Z,2.8,9.9,38.7715,14.1313,"SICILY, ITALY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000197
+20261211_0000199,2026-12-11T12:02:18.200Z,3.3,45,41.9973,49.3613,"CASPIAN SEA, OFFSHORE AZERBAIJAN",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000199
+uu80167531,2026-12-11T12:00:36.410Z,0.1,2.2,44.7338,-110.955,"14 km NE of West Yellowstone, Montana",USGS,0,0,https://sismosfera.com/sismo/uu80167531
+aka2026ymhndn,2026-12-11T11:59:14.840Z,1.5,3.3,65.217,-149.317,"7 km NNE of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymhndn
+aka2026ymhisw,2026-12-11T11:54:09.865Z,2.7,10.6,65.22,-149.399,"8 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymhisw
+20261211_0000209,2026-12-11T11:49:53.100Z,2.8,9,35.14,23.58,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000209
+20261211_0000239,2026-12-11T11:44:46.917Z,2.7,7.7,35.1695,23.6028,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000239
+20261211_0000195,2026-12-11T11:43:45.250Z,3,13.5,35.1844,23.642,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000195
+20261211_0000193,2026-12-11T11:43:12.000Z,3,241.8,-23.98,-67.32,"SALTA, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000193
+20261211_0000190,2026-12-11T11:42:48.000Z,4.1,40,-1.81,100.72,"SOUTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000190
+geonet_2026p931042,2026-12-11T11:39:37.905Z,1.8,11,-39.0462,177.8073,"30 km east of Wairoa, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p931042
+inpres_20261211113355,2026-12-11T11:33:55.000Z,2.6,194,-24.094,-66.938,"SALTA, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261211113355
+aka2026ymgoum,2026-12-11T11:31:10.500Z,1.6,56.8,61.722,-149.664,"11 km NNW of Meadow Lakes, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymgoum
+20261211_0000187,2026-12-11T11:26:37.300Z,1.4,12.2,40.8075,31.6865,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000187
+20261211_0000186,2026-12-11T11:25:08.000Z,0.9,6.5,40.8605,31.7052,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000186
+aka2026ymgibj,2026-12-11T11:23:24.080Z,2,84.8,60.936,-151.743,"35 km WSW of Tyonek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymgibj
+20261211_0000183,2026-12-11T11:21:21.000Z,3.2,10,-7.8,120.52,"FLORES SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000183
+20261211_0000184,2026-12-11T11:19:47.170Z,1.4,12.5,40.8193,31.6898,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000184
+20261211_0000180,2026-12-11T11:19:12.000Z,4,10,-3.14,130.63,"SERAM, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000180
+20261211_0000181,2026-12-11T11:18:54.260Z,2.1,9.8,40.0053,41.4493,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000181
+20261211_0000189,2026-12-11T11:17:24.170Z,2.6,5.6,40.0455,41.4527,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000189
+20261211_0000182,2026-12-11T11:15:35.000Z,0.9,6.7,40.856,31.6998,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000182
+20261211_0000179,2026-12-11T11:10:04.638Z,2.2,5,45.4765,2.3211,"FRANCE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000179
+nc75476841,2026-12-11T11:04:48.690Z,0.7,3.5,38.8032,-122.7793,"3 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476841
+20261211_0000194,2026-12-11T11:02:56.536Z,2.3,0,48.2416,-1.4986,"FRANCE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000194
+nc75476836,2026-12-11T11:01:53.790Z,1,2,38.8243,-122.7835,"5 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476836
+20261211_0000176,2026-12-11T10:58:35.000Z,0.5,8.6,40.8525,31.715,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000176
+20261211_0000198,2026-12-11T10:58:23.000Z,2.2,10,-26.668,27.91,"SOUTH AFRICA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000198
+ssn_mx_20261211_045745_17,2026-12-11T10:57:45.000Z,1.7,13.3,22.993,-109.744,"8 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_045745_17
+20261211_0000173,2026-12-11T10:53:13.000Z,4.1,10,-0.76,122.26,"SULAWESI, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000173
+20261211_0000205,2026-12-11T10:51:01.000Z,2.8,9,35.15,23.58,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000205
+ssn_mx_20261211_045000_28,2026-12-11T10:50:00.000Z,2.8,57.6,17.725,-100.326,"58 km al Norte de Atoyac de Alvarez, Guerrero, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_045000_28
+20261211_0000192,2026-12-11T10:49:30.030Z,2.6,19.8,38.7401,21.2947,"GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000192
+aka2026ymfeqp,2026-12-11T10:49:29.394Z,0.7,5,61.335,-152.194,"63 km WNW of Beluga, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymfeqp
+20261211_0000178,2026-12-11T10:49:20.000Z,1.1,7,38.5755,31.8723,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000178
+20261211_0000174,2026-12-11T10:49:13.780Z,2.4,14.4,38.8065,27.1257,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000174
+ssn_mx_20261211_044651_30,2026-12-11T10:46:51.000Z,3,113.9,16.675,-94.401,"51 km al Noreste de Union Hidalgo, Oaxaca, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_044651_30
+20261211_0000185,2026-12-11T10:46:38.970Z,2.8,8,39.09,21.74,"GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000185
+geonet_2026p930942,2026-12-11T10:46:03.323Z,2.3,119,-41.2596,172.8274,"20 km south-west of Motueka, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p930942
+aka2026ymexwe,2026-12-11T10:41:39.463Z,1.4,111.9,59.997,-152.932,"66 km WNW of Anchor Point, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymexwe
+ingv_48316112,2026-12-11T10:41:37.420Z,1.1,9,43.1525,12.5782,"2 km W Valfabbrica (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48316112
+aka2026ymewvy,2026-12-11T10:40:47.447Z,0.4,5,60.041,-153.077,"64 km ENE of Pedro Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymewvy
+nc75476826,2026-12-11T10:39:55.420Z,0.7,1.9,38.8355,-122.8185,"8 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476826
+ssn_mx_20261211_043927_32,2026-12-11T10:39:27.000Z,3.2,15,16.009,-97.576,"15 km al Oeste de Rio Grande, Oaxaca, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_043927_32
+nc75476821,2026-12-11T10:36:41.110Z,2.4,1.8,38.8243,-122.7807,"5 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476821
+uu80167521,2026-12-11T10:32:07.480Z,0.9,10.1,44.6958,-110.0593,"35 km S of Silver Gate, Montana",USGS,0,0,https://sismosfera.com/sismo/uu80167521
+20261211_0000169,2026-12-11T10:26:59.000Z,3.9,10,-8.16,120.89,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000169
+tx2026yigniy,2026-12-11T10:26:09.068Z,1.9,6.1,31.669,-104.373,"56 km S of Whites City, New Mexico",USGS,0,0,https://sismosfera.com/sismo/tx2026yigniy
+20261211_0000168,2026-12-11T10:25:24.000Z,2.9,26.3,-36.71,-73.06,"OFFSHORE BIO-BIO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000168
+20261211_0000171,2026-12-11T10:25:09.720Z,1.6,12.1,40.8248,31.6917,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000171
+ssn_mx_20261211_041555_39,2026-12-11T10:15:55.000Z,3.9,16,15.118,-97.373,"89 km al Suroeste de Puerto Escondido, Oaxaca, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_041555_39
+nc75476811,2026-12-11T10:14:14.710Z,0.3,2,38.8273,-122.8147,"8 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476811
+aka2026ymdzse,2026-12-11T10:13:46.780Z,1.8,5.8,65.246,-149.459,"11 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymdzse
+20261211_0000165,2026-12-11T10:13:10.000Z,2.6,35.7,-21.44,-70.52,"OFFSHORE ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000165
+20261211_0000166,2026-12-11T10:10:50.000Z,1,6.9,40.8523,31.7038,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000166
+20261211_0000264,2026-12-11T10:10:10.000Z,2.7,9,7.6598,-80.5913,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000264
+nc75476806,2026-12-11T10:08:37.940Z,1,1.1,38.7822,-122.7263,"3 km ENE of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476806
+aka2026ymduyo,2026-12-11T10:08:18.789Z,2.7,7.7,65.21,-149.413,"7 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymduyo
+ssn_mx_20261211_040335_42,2026-12-11T10:03:35.000Z,4.2,7.6,14.539,-93.161,"100 km al Suroeste de Huixtla, Chiapas, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_040335_42
+ci41588760,2026-12-11T10:03:12.140Z,2.1,3.6,35.9562,-117.395,"21 km N of Searles Valley, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588760
+ingv_48315872,2026-12-11T10:02:57.200Z,1.6,17,42.459,13.1815,"4 km W Cagnano Amiterno (AQ)",INGV,0,0,https://sismosfera.com/sismo/ingv_48315872
+20261211_0000163,2026-12-11T10:00:02.000Z,3.2,40,-36.72,-73.53,"OFFSHORE BIO-BIO, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000163
+aka2026ymdncq,2026-12-11T09:59:21.206Z,0.9,67.9,60.132,-153.1,"67 km E of Port Alsworth, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymdncq
+pr71541363,2026-12-11T09:58:16.390Z,1.9,12.5,18.0023,-67.0157,"4 km NE of La Parguera, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541363
+ingv_48315792,2026-12-11T09:54:53.060Z,0.6,12,43.4085,12.7652,"7 km NE Costacciaro (PG)",INGV,0,0,https://sismosfera.com/sismo/ingv_48315792
+ci41588752,2026-12-11T09:49:26.100Z,2,7.9,35.2485,-118.5993,"19 km NW of Tehachapi, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588752
+20261211_0000161,2026-12-11T09:48:51.000Z,2.7,141.7,-21.46,-68.14,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000161
+20261211_0000280,2026-12-11T09:47:40.000Z,2.9,1,-25.955,-66.833,"CATAMARCA, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000280
+20261211_0000162,2026-12-11T09:47:00.720Z,1.7,12.8,40.8093,31.6657,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000162
+20261211_0000158,2026-12-11T09:46:32.000Z,2.6,127,-21.14,-68.84,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000158
+inpres_20261211094620,2026-12-11T09:46:20.000Z,2.9,8,-25.987,-66.696,"SALTA, Argentina (INPRES)",INPRES,0,0,https://sismosfera.com/sismo/inpres_20261211094620
+aka2026ymdbjr,2026-12-11T09:45:44.636Z,2,0.2,65.239,-149.438,"10 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymdbjr
+20261211_0000156,2026-12-11T09:43:01.000Z,3.8,8,7.5812,-80.5335,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000156
+uu80167516,2026-12-11T09:42:29.760Z,1.1,2.5,38.5233,-112.8782,"18 km NE of Milford, Utah",USGS,0,0,https://sismosfera.com/sismo/uu80167516
+ssn_mx_20261211_033240_11,2026-12-11T09:32:40.000Z,1.1,11.8,22.991,-109.73,"8 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_033240_11
+ingv_48315622,2026-12-11T09:32:09.950Z,1,0.4,40.8228,14.4288,"Vesuvio",INGV,0,0,https://sismosfera.com/sismo/ingv_48315622
+aka2026ymcoam,2026-12-11T09:30:19.639Z,1.5,137.3,59.991,-153.534,"39 km NE of Pedro Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymcoam
+ssn_mx_20261211_032947_37,2026-12-11T09:29:47.000Z,3.7,141.8,17.342,-94.618,"69 km al Noreste de Matias Romero, Oaxaca, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_032947_37
+20261211_0000152,2026-12-11T09:27:02.000Z,1.1,5.8,39.8043,33.3885,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000152
+20261211_0000154,2026-12-11T09:24:58.700Z,2.1,9,-0.23,-78.38,"ECUADOR",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000154
+20261211_0000261,2026-12-11T09:24:17.000Z,3.2,9,7.6728,-81.3798,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000261
+20261211_0000172,2026-12-11T09:22:58.600Z,2.9,8.4,35.6338,23.1857,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000172
+geonet_2026p930781,2026-12-11T09:20:25.158Z,1.3,13.7,-39.2343,175.2027,"25 km north-west of Ohakune, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p930781
+aka2026ymcczj,2026-12-11T09:17:37.913Z,1.9,93.7,59.498,-152.902,"57 km WNW of Nanwalek, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymcczj
+us7000u5kp,2026-12-11T09:17:14.878Z,2.3,5,36.846,-105.01,"33 km NNE of Ute Park, New Mexico",USGS,0,0,https://sismosfera.com/sismo/us7000u5kp
+20261211_0000153,2026-12-11T09:16:30.270Z,1.6,13.3,39.4319,39.1396,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000153
+20261211_0000155,2026-12-11T09:14:54.130Z,1.7,10,39.0517,29.8742,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000155
+ssn_mx_20261211_031202_12,2026-12-11T09:12:02.000Z,1.2,11.7,22.996,-109.734,"8 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_031202_12
+ssn_mx_20261211_031135_10,2026-12-11T09:11:35.000Z,1,11,22.997,-109.751,"8 km al Suroeste de San Jose del Cabo, Baja California Sur, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_031135_10
+geonet_2026p930760,2026-12-11T09:09:24.052Z,1.7,38.9,-39.8715,176.7134,"15 km north-east of Waipukurau, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p930760
+20261211_0000148,2026-12-11T09:09:08.000Z,0.8,7,40.86,31.6965,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000148
+20261211_0000150,2026-12-11T09:08:52.000Z,1.3,7,38.3075,38.0913,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000150
+20261211_0000147,2026-12-11T09:08:27.000Z,3.1,10,-8.43,121.41,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000147
+ssn_mx_20261211_030648_30,2026-12-11T09:06:48.000Z,3,4.1,17.362,-101.323,"20 km al Suroeste de Petatlan, Guerrero, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_030648_30
+us7000u5kn,2026-12-11T09:04:24.249Z,4.4,539.6,-20.3282,-177.9251,"288 km WNW of Houma, Tonga",USGS,0,0,https://sismosfera.com/sismo/us7000u5kn
+20261211_0000146,2026-12-11T09:02:21.000Z,1.8,6.9,37.7463,36.1025,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000146
+20261211_0000145,2026-12-11T09:02:19.000Z,2.6,80,-22.67,-68.93,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000145
+aka2026ymbooy,2026-12-11T09:00:59.074Z,1.7,114,60.17,-152.676,"57 km WNW of Ninilchik, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymbooy
+20261211_0000151,2026-12-11T09:00:34.000Z,1.2,7,37.2005,36.9447,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000151
+nc75476786,2026-12-11T09:00:17.010Z,1,0.4,38.7902,-122.7775,"2 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476786
+20261211_0000144,2026-12-11T08:59:14.000Z,3.2,10,10.4779,-86.4939,"OFF COAST OF COSTA RICA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000144
+aka2026ymbltb,2026-12-11T08:59:08.076Z,1.8,74,58.411,-153.594,"56 km NW of Aleneva, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymbltb
+ssn_mx_20261211_025612_39,2026-12-11T08:56:12.000Z,3.9,87.1,14.873,-92.49,"25 km al Oeste de Tapachula, Chiapas, México",SSN,0,0,https://sismosfera.com/sismo/ssn_mx_20261211_025612_39
+ingv_48315272,2026-12-11T08:55:36.330Z,1.7,9.5,44.3543,10.1128,"7 km N Comano (MS)",INGV,0,0,https://sismosfera.com/sismo/ingv_48315272
+aka2026ymbhar,2026-12-11T08:52:16.929Z,1.7,0.6,65.229,-149.473,"10 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymbhar
+aka2026ymbery,2026-12-11T08:49:35.731Z,1.6,5.1,65.235,-149.402,"9 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ymbery
+20261211_0000142,2026-12-11T08:49:29.000Z,3.7,11,10.531,-86.13,"OFF COAST OF COSTA RICA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000142
+ci41588744,2026-12-11T08:49:20.750Z,1.7,2.6,35.9585,-117.3932,"21 km N of Searles Valley, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588744
+nc75476776,2026-12-11T08:46:36.630Z,0.2,1.8,38.8327,-122.8067,"7 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476776
+ci41588736,2026-12-11T08:44:30.760Z,0.8,8.4,34.1893,-117.674,"10 km NNW of Upland, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588736
+ci41588728,2026-12-11T08:38:42.700Z,1.3,10.7,36.1798,-118.0923,"14 km SW of Olancha, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588728
+ci41588720,2026-12-11T08:37:26.580Z,0.8,15.5,33.9793,-116.6363,"9 km SW of Morongo Valley, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588720
+20261211_0000138,2026-12-11T08:34:37.400Z,2.2,12.1,37.2947,34.912,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000138
+20261211_0000140,2026-12-11T08:33:39.000Z,2.6,11,42.96,5.7,"WESTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000140
+20261211_0000141,2026-12-11T08:32:54.000Z,3.9,10,-8.38,121.3,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000141
+20261211_0000134,2026-12-11T08:30:44.000Z,2.9,80.9,-24.62,-69.37,"ANTOFAGASTA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000134
+20261211_0000232,2026-12-11T08:27:36.000Z,3.2,5,16.736,-99.491,"GUERRERO, MEXICO",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000232
+20261211_0000135,2026-12-11T08:26:08.000Z,4.1,10,4.79,96.75,"NORTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000135
+nc75476766,2026-12-11T08:25:51.780Z,1.7,1.3,38.7865,-122.7392,"2 km NE of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476766
+uu80167511,2026-12-11T08:25:32.770Z,1.1,4,38.5158,-112.9187,"15 km NNE of Milford, Utah",USGS,0,0,https://sismosfera.com/sismo/uu80167511
+20261211_0000233,2026-12-11T08:22:50.000Z,3.6,5.1,17.745,-95.619,"VERACRUZ, MEXICO",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000233
+20261211_0000139,2026-12-11T08:22:17.000Z,0.8,7,40.8475,31.7237,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000139
+nc75476761,2026-12-11T08:21:37.950Z,2,3.3,36.005,-120.5637,"17 km NW of Parkfield, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476761
+20261211_0000133,2026-12-11T08:19:56.000Z,2.8,10,4.76,96.82,"NORTHERN SUMATRA, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000133
+20261211_0000137,2026-12-11T08:19:53.360Z,1.6,14.6,40.8426,31.6797,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000137
+nc75476756,2026-12-11T08:18:41.540Z,0.7,4.9,38.8328,-122.8058,"7 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476756
+20261211_0000131,2026-12-11T08:17:16.310Z,2.4,7,39.4228,39.1143,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000131
+ci41588704,2026-12-11T08:14:19.180Z,1.4,9,34.0253,-118.446,"4 km SSW of Westwood, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588704
+tx2026yicbbi,2026-12-11T08:13:20.795Z,1.6,5.8,31.712,-104.525,"53 km SSW of Whites City, New Mexico",USGS,0,0,https://sismosfera.com/sismo/tx2026yicbbi
+aka2026ylzyky,2026-12-11T08:12:22.299Z,1.1,41.2,61.077,-147.761,"60 km ENE of Whittier, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylzyky
+nc75476751,2026-12-11T08:10:41.340Z,0.9,0.7,38.7585,-122.7107,"2 km SW of Anderson Springs, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476751
+geonet_2026p930644,2026-12-11T08:07:18.931Z,1.9,17.2,-40.1597,176.7728,"20 km north-east of Porangahau, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p930644
+20261211_0000128,2026-12-11T08:07:13.000Z,3,285.3,-22.88,-66.83,"JUJUY, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000128
+20261211_0000129,2026-12-11T08:06:35.200Z,2.4,10.2,38.052,-26.343,"AZORES ISLANDS, PORTUGAL",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000129
+hv75083482,2026-12-11T08:02:29.130Z,2.2,35.5,19.1945,-155.3947,"8 km E of Pāhala, Hawaii",USGS,0,0,https://sismosfera.com/sismo/hv75083482
+ci41588696,2026-12-11T08:01:02.370Z,1.7,12.9,33.8443,-118.147,"2 km SW of Lakewood, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588696
+nc75476746,2026-12-11T07:59:15.790Z,0.6,2.1,38.8337,-122.8068,"7 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476746
+20261211_0000130,2026-12-11T07:58:47.000Z,4,148.6,17.334,-94.503,"VERACRUZ, MEXICO",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000130
+aka2026ylzmmu,2026-12-11T07:58:33.601Z,1.6,5,65.267,-149.421,"13 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylzmmu
+nc75476736,2026-12-11T07:58:22.940Z,1.7,2.2,38.8325,-122.8067,"7 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476736
+ci41588688,2026-12-11T07:58:08.970Z,1.3,16.9,34.0948,-117.315,"2 km N of Colton, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588688
+aka2026ylzkjq,2026-12-11T07:56:10.390Z,1.5,13.2,61.579,-141.668,"68 km ENE of McCarthy, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylzkjq
+20261211_0000123,2026-12-11T07:53:14.450Z,2.9,11.6,40.8352,31.6973,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000123
+tx2026yibmbz,2026-12-11T07:52:46.186Z,1.5,6.6,31.598,-104.105,"43 km NW of Toyah, Texas",USGS,0,0,https://sismosfera.com/sismo/tx2026yibmbz
+20261211_0000124,2026-12-11T07:52:21.000Z,2.6,131,-32.13,-67.22,"SAN LUIS, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000124
+ingv_48314722,2026-12-11T07:52:09.860Z,1,10.7,46.8207,11.0508,"Confine Italia-Austria (AUSTRIA)",INGV,0,0,https://sismosfera.com/sismo/ingv_48314722
+jma_6b1bac4e71973906912546f9,2026-12-11T07:52:00.000Z,2.7,10,43.6,143.8,"Japón (Red JMA)",JMA,0,0,https://sismosfera.com/sismo/jma_6b1bac4e71973906912546f9
+20261211_0000175,2026-12-11T07:50:16.600Z,4.1,10,55.03,97.37,"IRKUTSKAYA OBLAST', RUSSIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000175
+20261211_0000126,2026-12-11T07:49:45.190Z,2,1.7,39.4212,39.122,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000126
+aka2026ylzcgf,2026-12-11T07:46:47.366Z,2.5,93.4,60.006,-152.623,"50 km W of Happy Valley, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylzcgf
+ci41588680,2026-12-11T07:45:06.090Z,0.5,2.4,33.4467,-116.669,"12 km S of Anza, CA",USGS,0,0,https://sismosfera.com/sismo/ci41588680
+20261211_0000125,2026-12-11T07:43:28.010Z,2.6,8.8,45.1531,27.027,"ROMANIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000125
+20261211_0000121,2026-12-11T07:42:42.000Z,4.5,9,8.434,-82.2247,"PANAMA-COSTA RICA BORDER REGION",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000121
+nc75476731,2026-12-11T07:41:20.000Z,0.7,3,38.8238,-122.799,"6 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476731
+20261211_0000119,2026-12-11T07:40:37.590Z,1.4,7,40.8643,34.3958,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000119
+us7000u5k4,2026-12-11T07:40:24.492Z,4.3,55.5,38.4865,142.0541,"53 km E of Onagawa Chō, Japan",USGS,0,0,https://sismosfera.com/sismo/us7000u5k4
+nc75476726,2026-12-11T07:38:16.200Z,1.6,2.4,36.6203,-121.2633,"15 km NW of Pinnacles, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476726
+20261211_0000262,2026-12-11T07:35:37.000Z,3.3,16,7.716,-80.8933,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000262
+20261211_0000116,2026-12-11T07:32:59.250Z,2.8,5.9,39.4245,39.1172,"EASTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000116
+20261211_0000118,2026-12-11T07:27:59.000Z,1.2,7,38.9367,26.7567,"NEAR THE COAST OF WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000118
+20261211_0000115,2026-12-11T07:25:53.000Z,0.6,6.8,40.8712,31.6928,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000115
+20261211_0000114,2026-12-11T07:24:21.000Z,0.4,6.9,40.842,31.704,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000114
+20261211_0000108,2026-12-11T07:20:53.000Z,4.2,1,7.5902,-80.5315,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000108
+20261211_0000113,2026-12-11T07:20:12.000Z,0.7,7,40.8562,31.7112,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000113
+20261211_0000117,2026-12-11T07:18:57.000Z,1.4,6.3,37.6023,36.9163,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000117
+ingv_48314502,2026-12-11T07:16:40.890Z,1.6,15.7,44.6167,7.2267,"5 km NE Sampeyre (CN)",INGV,0,0,https://sismosfera.com/sismo/ingv_48314502
+20261211_0000136,2026-12-11T07:14:19.000Z,2.8,10,35.15,23.59,"CRETE, GREECE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000136
+us7000u5k1,2026-12-11T07:13:10.971Z,4.4,156,17.3145,-94.4045,"6 km NE of Poblado 10, Mexico",USGS,0,0,https://sismosfera.com/sismo/us7000u5k1
+ingv_48314442,2026-12-11T07:12:34.050Z,1.4,10.5,41.9538,14.0347,"5 km E Rocca Pia (AQ)",INGV,0,0,https://sismosfera.com/sismo/ingv_48314442
+uu80008418,2026-12-11T07:12:17.010Z,1,11.4,39.1077,-110.4108,"24 km WNW of Green River, Utah",USGS,0,0,https://sismosfera.com/sismo/uu80008418
+20261211_0000111,2026-12-11T07:12:08.020Z,1.4,12.1,39.4957,37.543,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000111
+nc75476721,2026-12-11T07:04:35.300Z,1.1,2,38.8212,-122.7632,"3 km W of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476721
+aka2026ylxpyt,2026-12-11T07:02:38.798Z,2.5,5,61.727,-154.214,"76 km ENE of Lime Village, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylxpyt
+us7000u5jx,2026-12-11T07:02:15.396Z,3.4,178.2,-24.2152,-67.1302,"82 km W of San Antonio de los Cobres, Argentina",USGS,0,0,https://sismosfera.com/sismo/us7000u5jx
+20261211_0000110,2026-12-11T07:00:11.000Z,0.8,11.9,40.8208,31.6835,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000110
+aka2026ylxnag,2026-12-11T06:59:14.662Z,2,11.9,65.215,-149.457,"8 km NW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylxnag
+nc75476716,2026-12-11T06:57:52.560Z,1.6,1,38.8437,-122.8168,"8 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476716
+20261211_0000107,2026-12-11T06:56:07.640Z,1.7,11.5,40.826,31.6913,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000107
+nc75476711,2026-12-11T06:52:40.660Z,1.1,0.6,37.5282,-121.6847,"19 km SSE of Livermore, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476711
+20261211_0000102,2026-12-11T06:52:37.390Z,2.5,5,40.1752,31.7742,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000102
+aka2026ylxgrk,2026-12-11T06:51:56.432Z,1.3,5,61.269,-147.666,"60 km S of Glacier View, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylxgrk
+20261211_0000109,2026-12-11T06:51:07.170Z,1.7,13.4,37.0818,28.132,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000109
+20261211_0000098,2026-12-11T06:50:46.150Z,2.2,13.7,40.8032,31.6713,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000098
+pr71541353,2026-12-11T06:49:30.710Z,2.7,7.7,18.091,-67.164,"1 km WNW of Cabo Rojo, Puerto Rico",USGS,0,0,https://sismosfera.com/sismo/pr71541353
+20261211_0000104,2026-12-11T06:44:52.140Z,1.4,13.6,40.8295,31.7217,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000104
+nc75476701,2026-12-11T06:44:28.140Z,1,2.6,38.8203,-122.8005,"6 km NW of The Geysers, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476701
+aka2026ylwyrb,2026-12-11T06:42:40.613Z,1.5,5,65.257,-149.459,"12 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylwyrb
+aka2026ylwwnd,2026-12-11T06:40:12.792Z,2.6,9.9,65.235,-149.416,"9 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylwwnd
+20261211_0000160,2026-12-11T06:38:44.000Z,3.7,9,28.635,94.323,"ARUNACHAL PRADESH, INDIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000160
+20261211_0000122,2026-12-11T06:38:13.380Z,2,8.7,35.4452,29.5625,"EASTERN MEDITERRANEAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000122
+aka2026ylwtvb,2026-12-11T06:37:06.001Z,1.8,4.9,65.233,-149.452,"10 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylwtvb
+20261211_0000103,2026-12-11T06:36:28.150Z,0.8,12.4,40.8081,31.6716,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000103
+20261211_0000101,2026-12-11T06:32:04.160Z,1.1,13.9,40.8421,31.6943,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000101
+20261211_0000097,2026-12-11T06:26:47.000Z,0.5,6.8,40.8618,31.6907,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000097
+uw714147552,2026-12-11T06:25:42.090Z,1.7,9.7,47.9537,-121.8105,"7 km N of North Sultan, Washington",USGS,0,0,https://sismosfera.com/sismo/uw714147552
+20261211_0000094,2026-12-11T06:24:40.050Z,1.7,4.7,43.0138,0.1701,"FRANCE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000094
+nc75476696,2026-12-11T06:23:09.310Z,1.4,2.5,37.3555,-121.3473,"23 km SW of Patterson, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476696
+20261211_0000099,2026-12-11T06:16:41.410Z,1.5,7,37.816,36.2817,"CENTRAL TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000099
+jma_6b1b954c71973906912546f7,2026-12-11T06:14:00.000Z,2.4,10,32.2,130.5,"Amakusa y Ashikita, Kumamoto, Japón (JMA)",JMA,0,0,https://sismosfera.com/sismo/jma_6b1b954c71973906912546f7
+20261211_0000096,2026-12-11T06:10:51.370Z,1.1,14.2,40.8083,31.6565,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000096
+nc75476691,2026-12-11T06:10:42.900Z,0.3,2,38.8397,-122.8098,"8 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476691
+20261211_0000255,2026-12-11T06:10:10.000Z,2.6,11,7.5037,-80.6307,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000255
+20261211_0000091,2026-12-11T06:08:42.000Z,2.9,5,25.971,90.699,"MEGHALAYA, INDIA REGION",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000091
+aka2026ylvupw,2026-12-11T06:08:01.752Z,2.1,109.3,62.151,-152.048,"38 km WNW of Skwentna, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylvupw
+aka2026ylvtev,2026-12-11T06:06:23.307Z,1.4,3.8,65.257,-149.473,"13 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylvtev
+nc75476686,2026-12-11T06:05:52.540Z,2,9.4,36.403,-120.9902,"20 km SE of Pinnacles, CA",USGS,0,2,https://sismosfera.com/sismo/nc75476686
+20261211_0000089,2026-12-11T06:05:10.000Z,2.5,14,-7.98,120.38,"FLORES SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000089
+20261211_0000095,2026-12-11T06:02:41.730Z,1.5,12.5,40.8277,31.6783,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000095
+aka2026ylvmxt,2026-12-11T05:59:33.843Z,2.1,154.2,59.967,-153.391,"44 km ENE of Pedro Bay, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylvmxt
+20261211_0000084,2026-12-11T05:57:30.000Z,2.9,91,-21.29,-69.22,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000084
+20261211_0000087,2026-12-11T05:51:23.000Z,3,9,5.18,126.75,"MINDANAO, PHILIPPINES",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000087
+aka2026yluztk,2026-12-11T05:48:56.943Z,2,114,61.841,-151.862,"29 km SW of Skwentna, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yluztk
+20261211_0000083,2026-12-11T05:48:54.000Z,3.2,201.3,-23.95,-66.82,"JUJUY, ARGENTINA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000083
+20261211_0000092,2026-12-11T05:47:38.730Z,1.9,13.1,40.8212,31.6857,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000092
+20261211_0000088,2026-12-11T05:47:22.000Z,4.2,128.1,17.319,-94.873,"VERACRUZ, MEXICO",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000088
+us7000u5je,2026-12-11T05:46:54.753Z,4.8,10,28.4659,94.5294,"16 km ESE of Shi Yomi, India",USGS,0,0,https://sismosfera.com/sismo/us7000u5je
+nc75476676,2026-12-11T05:45:43.330Z,1.3,1.4,38.8348,-122.7848,"6 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476676
+20261211_0000082,2026-12-11T05:45:16.000Z,3.1,122.6,-21.09,-68.93,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000082
+20261211_0000081,2026-12-11T05:44:04.000Z,0.7,7,40.8637,31.7062,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000081
+us7000u5jy,2026-12-11T05:42:06.747Z,4.2,10,51.7386,177.0821,"292 km ESE of Attu Station, Alaska",USGS,0,0,https://sismosfera.com/sismo/us7000u5jy
+20261211_0000079,2026-12-11T05:37:46.000Z,3.5,16,-8.24,121.38,"FLORES REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000079
+aka2026ylusym,2026-12-11T05:36:10.076Z,3,5,65.178,-149.296,"3 km NE of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026ylusym
+20261211_0000080,2026-12-11T05:30:20.000Z,0.8,7.8,40.8562,31.6813,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000080
+20261211_0000077,2026-12-11T05:29:18.000Z,0.8,7.2,40.8773,31.701,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000077
+20261211_0000076,2026-12-11T05:25:41.000Z,0.8,8.8,40.8583,31.7005,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000076
+aka2026yluirz,2026-12-11T05:24:18.450Z,1.9,5.5,65.223,-149.441,"9 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yluirz
+20261211_0000075,2026-12-11T05:23:45.000Z,1,7,40.8298,31.7003,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000075
+aka2026yluewz,2026-12-11T05:19:54.752Z,3.2,0.5,65.217,-149.407,"7 km NNW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yluewz
+geonet_2026p930330,2026-12-11T05:19:48.792Z,2.8,18,-44.7024,167.549,"30 km west of Milford Sound, New Zealand",GEONET,0,0,https://sismosfera.com/sismo/geonet_2026p930330
+20261211_0000072,2026-12-11T05:18:10.580Z,2.3,6.4,38.5937,13.9985,"SICILY, ITALY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000072
+20261211_0000070,2026-12-11T05:16:44.000Z,3,10,-9.87,119.89,"SUMBA REGION, INDONESIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000070
+20261211_0000225,2026-12-11T05:16:15.000Z,3.2,8,7.6428,-81.4975,"PANAMA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000225
+20261211_0000068,2026-12-11T05:14:51.000Z,3,92.6,-20.23,-69.2,"TARAPACA, CHILE",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000068
+aka2026yluajo,2026-12-11T05:14:42.762Z,1.7,11.2,65.193,-149.439,"6 km NW of Minto, Alaska",USGS,0,0,https://sismosfera.com/sismo/aka2026yluajo
+20261211_0000067,2026-12-11T05:14:10.000Z,0.9,7,40.8192,31.6747,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000067
+20261211_0000071,2026-12-11T05:10:54.000Z,0.9,7,40.8235,31.6607,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000071
+20261211_0000066,2026-12-11T05:09:28.490Z,1.2,7,40.8435,31.7185,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000066
+20261211_0000063,2026-12-11T05:09:16.000Z,3.2,171.5,-21.23,-68.07,"POTOSI, BOLIVIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000063
+20261211_0000073,2026-12-11T05:08:32.297Z,2.6,19.3,37.2812,20.787,"IONIAN SEA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000073
+20261211_0000065,2026-12-11T05:08:05.000Z,1.4,9.3,40.836,31.695,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000065
+20261211_0000093,2026-12-11T05:06:02.300Z,4.2,115,54.35,158.79,"KAMCHATKA PENINSULA, RUSSIA",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000093
+20261211_0000062,2026-12-11T05:01:58.210Z,4.3,7,40.8168,31.6618,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000062
+aka2026yltogv,2026-12-11T05:00:44.616Z,5.2,5,65.228,-149.4,"8 km NNW of Minto, Alaska",USGS,0,1293,https://sismosfera.com/sismo/aka2026yltogv
+20261211_0000143,2026-12-11T04:58:48.623Z,2,1,50.2347,18.972,"POLAND",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000143
+nc75476666,2026-12-11T04:58:00.080Z,1.2,2.2,38.8352,-122.788,"6 km WNW of Cobb, CA",USGS,0,0,https://sismosfera.com/sismo/nc75476666
+20261211_0000064,2026-12-11T04:56:36.000Z,0.9,7.2,40.8608,31.7162,"WESTERN TURKEY",EMSC,0,0,https://sismosfera.com/sismo/20261211_0000064
