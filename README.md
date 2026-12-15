@@ -1,6 +1,6 @@
 # 🌍 Sismosfera Open Seismic Catalog & Web Component
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890204.svg)](https://doi.org/10.5281/zenodo.24890204) ![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-059669) ![Code License: MIT](https://img.shields.io/badge/Widget_Code-MIT-0284c7)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890204.svg)](https://doi.org/10.5281/zenodo.24890204) ![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-059669) ![Code License: MIT](https://img.shields.io/badge/Widget_Code-MIT-0284c7) [![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=sismosfera-earthquakes)
 
 Repositorio oficial de **Ciencia Abierta, Datos Sismológicos en Tiempo Real (CSV / GeoJSON / OpenAPI 3.1)** y **Componente Web Embebible (`<sismosfera-map>`)** del ecosistema **[Sismosfera.com](https://sismosfera.com)** y **[TerremotosHoy.com](https://terremotoshoy.com)**.
 
